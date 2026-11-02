@@ -55,9 +55,9 @@ export function renderYear(year: number, list: Occurrence[], today: string): HTM
       cells.push(
         h(
           'span',
-          { class: `day${evs.length ? ' has' : ''}${d === today ? ' is-today' : ''}` },
+          { class: `day${evs.length ? ` has cat-${evs[0].category}` : ''}${d === today ? ' is-today' : ''}` },
           Number(d.slice(8)),
-          evs.length ? h('span', { class: 'dots' }, ...evs.map(dot)) : null,
+          evs.length > 1 ? h('span', { class: 'dots' }, ...evs.slice(1).map(dot)) : null,
         ),
       );
     }
@@ -65,7 +65,7 @@ export function renderYear(year: number, list: Occurrence[], today: string): HTM
     return h(
       'article',
       { class: 'month', 'aria-labelledby': `m-${m}` },
-      h('h3', { id: `m-${m}` }, monthName(first), h('small', {}, hijriSpan)),
+      h('header', { class: 'mhead' }, h('h3', { id: `m-${m}` }, monthName(first)), inMonth.length ? h('span', { class: 'count-badge' }, inMonth.length) : null, h('small', {}, hijriSpan)),
       h('div', { class: 'days', 'aria-hidden': 'true' }, ...headers.map((x) => x.cloneNode(true) as HTMLElement), ...cells),
       inMonth.length
         ? h(
@@ -77,8 +77,7 @@ export function renderYear(year: number, list: Occurrence[], today: string): HTM
                 {},
                 h(
                   'button',
-                  { class: 'ev', type: 'button', onclick: () => openCard(o, today) },
-                  dot(o),
+                  { class: `ev cat-${o.category}`, type: 'button', onclick: () => openCard(o, today) },
                   h('span', { class: 'd', 'aria-hidden': 'true' }, Number(o.start.slice(8))),
                   h('span', { class: 'n' }, nameOf(o), h('span', { class: 'sr-only' }, `${t('sep')}${gDate(o.start)}`)),
                   approx(o),
@@ -105,8 +104,8 @@ export function renderUpcoming(all: Occurrence[], today: string, limit = 40): HT
         {},
         h(
           'button',
-          { class: 'row', type: 'button', onclick: () => openCard(o, today) },
-          dot(o),
+          { class: `row cat-${o.category}`, type: 'button', onclick: () => openCard(o, today) },
+          h('span', { class: 'date', 'aria-hidden': 'true' }, h('b', {}, Number(o.start.slice(8))), h('small', {}, monthName(o.start))),
           h('span', {}, h('span', { class: 't' }, nameOf(o), ' ', approx(o)), h('span', { class: 's' }, `${gRange(o)} · ${hDate(o.start)}`)),
           h(
             'span',

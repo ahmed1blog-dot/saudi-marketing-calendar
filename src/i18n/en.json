@@ -111,5 +111,10 @@
         "a": "The data regenerates automatically every 1 January for the current year and the next two."
       }
     ]
+  },
+  "stats": {
+    "seasons": "19 seasons",
+    "years": "{a}–{b}",
+    "formats": "ICS · JSON · CSV"
   }
 }

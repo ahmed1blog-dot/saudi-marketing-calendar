@@ -32,12 +32,12 @@ test('year grid → card with dates, countdown, prep window and 3 ideas', async 
 test('category filter and upcoming view', async ({ page }) => {
   await page.goto(PAGE);
   await page.locator('[data-cat="religious"]').click();
-  await expect(page.locator('.mlist .ev .dot.cat-payday')).toHaveCount(0);
-  await expect(page.locator('.mlist .ev .dot.cat-religious').first()).toBeVisible();
+  await expect(page.locator('.mlist .ev.cat-payday')).toHaveCount(0);
+  await expect(page.locator('.mlist .ev.cat-religious').first()).toBeVisible();
   await page.locator('[data-key="upcoming"]').click();
   const first = page.locator('.list .row').first();
   await expect(first).toBeVisible();
-  await expect(page.locator('.list .row .dot:not(.cat-religious)')).toHaveCount(0);
+  await expect(page.locator('.list .row:not(.cat-religious)')).toHaveCount(0);
   await expect(page.locator('.badge').first()).toHaveText('تقريبي');
 });
 

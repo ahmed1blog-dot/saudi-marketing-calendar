@@ -77,15 +77,19 @@ function header(): HTMLElement {
     h(
       'div',
       { class: 'wrap' },
-      h('a', { class: 'brand', href: import.meta.env.BASE_URL }, logo(), t('title')),
-      h('button', { class: 'btn', type: 'button', onclick: toggleLang, lang: getLang() === 'ar' ? 'en' : 'ar', 'aria-label': t('langToggleLabel') }, icon(ICONS.globe), t('langToggle')),
+      h('a', { class: 'brand', href: import.meta.env.BASE_URL }, logo(), h('span', {}, t('title'))),
+      h(
+        'div',
+        { class: 'actions' },
+      h('button', { class: 'btn', type: 'button', onclick: toggleLang, lang: getLang() === 'ar' ? 'en' : 'ar', 'aria-label': t('langToggleLabel') }, icon(ICONS.globe), h('span', { class: 'lbl' }, t('langToggle'))),
       h('button', { class: 'icon-btn', type: 'button', onclick: toggleTheme, 'aria-label': t('themeToggle'), 'aria-pressed': String(isDark()) }, icon(ICONS.moon)),
       h(
         'a',
         { class: 'btn', href: `https://github.com/${REPO}`, target: '_blank', rel: 'noopener noreferrer' },
         icon(ICONS.github),
-        t('github'),
+        h('span', { class: 'lbl' }, t('github')),
         state.stars !== null ? h('span', { class: 'stars' }, `★ ${state.stars}`, h('span', { class: 'sr-only' }, ` ${t('githubStars')}`)) : null,
+      ),
       ),
     ),
   );
@@ -186,7 +190,14 @@ function render(): void {
   const main = h(
     'main',
     { id: 'main', class: 'wrap' },
-    h('div', { class: 'hero' }, h('h1', {}, t('title')), h('p', { class: 'tagline' }, t('tagline')), renderHero(all(), today)),
+    h(
+      'div',
+      { class: 'hero' },
+      h('h1', {}, t('title')),
+      h('p', { class: 'tagline' }, t('tagline')),
+      h('ul', { class: 'stats' }, ...[t('stats.seasons'), t('stats.years', { a: state.years[0], b: state.years[state.years.length - 1] }), t('stats.formats')].map((x) => h('li', {}, x))),
+      renderHero(all(), today),
+    ),
     controls(),
     h(
       'div',
