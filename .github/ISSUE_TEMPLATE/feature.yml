@@ -1,0 +1,15 @@
+name: "✨ اقتراح / Feature or new season"
+description: "موسم جديد أو ميزة / A new season or feature"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "الاقتراح / Proposal"
+      description: "لموسم جديد: الاسم، القاعدة (هجري/ميلادي/يدوي)، ومصدر رسمي / For a new season: name, rule and an official source"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "المصدر / Source"

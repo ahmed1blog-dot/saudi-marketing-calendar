@@ -1,0 +1,1043 @@
+{
+ "year": 2027,
+ "generated": "2026-11-02",
+ "count": 41,
+ "events": [
+  {
+   "uid": "citizen-account-20270110",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "hijri": "1448-08-02",
+   "prep_start": "2027-01-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "gov-salary-20270127",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "hijri": "1448-08-19",
+   "prep_start": "2027-01-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "ramadan-start-2027",
+   "event_id": "ramadan-start",
+   "name_ar": "بداية رمضان",
+   "name_en": "Ramadan begins",
+   "category": "religious",
+   "start": "2027-02-08",
+   "end": "2027-03-09",
+   "hijri": "1448-09-01",
+   "prep_start": "2027-01-09",
+   "prep_window_days": 30,
+   "approximate": true,
+   "ideas_ar": [
+    "باقات سحور وإفطار",
+    "عروض العشر الأواخر",
+    "هدايا العيد المبكرة"
+   ],
+   "ideas_en": [
+    "Suhoor and iftar bundles",
+    "Last-ten-nights offers",
+    "Early Eid gifts"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "citizen-account-20270210",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "hijri": "1448-09-03",
+   "prep_start": "2027-02-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "valentines-2027",
+   "event_id": "valentines",
+   "name_ar": "يوم الحب (موسم الهدايا)",
+   "name_en": "Valentine's Day (gift season)",
+   "category": "commercial",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "hijri": "1448-09-07",
+   "prep_start": "2027-01-24",
+   "prep_window_days": 21,
+   "approximate": false,
+   "ideas_ar": [
+    "بوكسات هدايا جاهزة",
+    "بطاقة إهداء مكتوبة مجاناً",
+    "توصيل في نفس اليوم"
+   ],
+   "ideas_en": [
+    "Ready-made gift boxes",
+    "Free handwritten gift card",
+    "Same-day delivery"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%A8"
+  },
+  {
+   "uid": "founding-day-2027",
+   "event_id": "founding-day",
+   "name_ar": "يوم التأسيس",
+   "name_en": "Founding Day",
+   "category": "national",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "hijri": "1448-09-15",
+   "prep_start": "2027-01-23",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "تغليف وهوية مستوحاة من 1727م",
+    "منتجات تراثية وقطع محدودة",
+    "محتوى عن قصة الدولة السعودية الأولى"
+   ],
+   "ideas_en": [
+    "Packaging inspired by 1727",
+    "Heritage products and limited editions",
+    "Stories about the first Saudi state"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3"
+  },
+  {
+   "uid": "gov-salary-20270228",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "hijri": "1448-09-21",
+   "prep_start": "2027-02-25",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "last-ten-nights-2027",
+   "event_id": "last-ten-nights",
+   "name_ar": "العشر الأواخر",
+   "name_en": "Last ten nights of Ramadan",
+   "category": "religious",
+   "start": "2027-02-28",
+   "end": "2027-03-09",
+   "hijri": "1448-09-21",
+   "prep_start": "2027-02-14",
+   "prep_window_days": 14,
+   "approximate": true,
+   "ideas_ar": [
+    "عروض ليلية بعد التراويح",
+    "تذكير بزكاة الفطر وسلال الصدقة",
+    "تجهيز طلبات العيد قبل الزحمة"
+   ],
+   "ideas_en": [
+    "Late-night offers after taraweeh",
+    "Zakat al-Fitr and charity basket reminders",
+    "Eid orders before the rush"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "eid-al-fitr-2027",
+   "event_id": "eid-al-fitr",
+   "name_ar": "عيد الفطر",
+   "name_en": "Eid al-Fitr",
+   "category": "religious",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "hijri": "1448-10-01",
+   "prep_start": "2027-02-16",
+   "prep_window_days": 21,
+   "approximate": true,
+   "ideas_ar": [
+    "كسوة العيد وتجهيز البيت",
+    "صناديق عيدية وهدايا",
+    "شحن مضمون قبل العيد"
+   ],
+   "ideas_en": [
+    "Eid outfits and home prep",
+    "Eidiya boxes and gifts",
+    "Guaranteed delivery before Eid"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "citizen-account-20270310",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "hijri": "1448-10-02",
+   "prep_start": "2027-03-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "flag-day-2027",
+   "event_id": "flag-day",
+   "name_ar": "يوم العلم",
+   "name_en": "Flag Day",
+   "category": "national",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "hijri": "1448-10-03",
+   "prep_start": "2027-02-25",
+   "prep_window_days": 14,
+   "approximate": false,
+   "ideas_ar": [
+    "لمسة خضراء على المنتجات والتغليف",
+    "محتوى عن معاني العلم",
+    "إصدار خاص بكمية محدودة"
+   ],
+   "ideas_en": [
+    "A green touch on products and packaging",
+    "Content on what the flag stands for",
+    "Limited special edition"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)"
+  },
+  {
+   "uid": "mothers-day-2027",
+   "event_id": "mothers-day",
+   "name_ar": "يوم الأم",
+   "name_en": "Mother's Day (Arab world)",
+   "category": "commercial",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "hijri": "1448-10-13",
+   "prep_start": "2027-02-28",
+   "prep_window_days": 21,
+   "approximate": false,
+   "ideas_ar": [
+    "دليل هدايا حسب الميزانية",
+    "تغليف هدايا مجاني",
+    "قصص العملاء مع أمهاتهم"
+   ],
+   "ideas_en": [
+    "Gift guide by budget",
+    "Free gift wrapping",
+    "Customer stories about their mothers"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%85"
+  },
+  {
+   "uid": "gov-salary-20270328",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "hijri": "1448-10-20",
+   "prep_start": "2027-03-25",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20270411",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "hijri": "1448-11-04",
+   "prep_start": "2027-04-08",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "gov-salary-20270427",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-04-27",
+   "end": "2027-04-27",
+   "hijri": "1448-11-20",
+   "prep_start": "2027-04-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20270510",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-05-10",
+   "end": "2027-05-10",
+   "hijri": "1448-12-04",
+   "prep_start": "2027-05-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "arafah-day-2027",
+   "event_id": "arafah-day",
+   "name_ar": "يوم عرفة",
+   "name_en": "Day of Arafah",
+   "category": "religious",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "hijri": "1448-12-09",
+   "prep_start": "2027-05-01",
+   "prep_window_days": 14,
+   "approximate": true,
+   "ideas_ar": [
+    "محتوى روحاني هادئ بلا بيع مباشر",
+    "تذكير بصيام عرفة",
+    "تجهيز عروض العيد قبلها بيوم"
+   ],
+   "ideas_en": [
+    "Calm spiritual content, no hard selling",
+    "Arafah fasting reminder",
+    "Line up Eid offers the day before"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "eid-al-adha-2027",
+   "event_id": "eid-al-adha",
+   "name_ar": "عيد الأضحى",
+   "name_en": "Eid al-Adha",
+   "category": "religious",
+   "start": "2027-05-16",
+   "end": "2027-05-19",
+   "hijri": "1448-12-10",
+   "prep_start": "2027-04-25",
+   "prep_window_days": 21,
+   "approximate": true,
+   "ideas_ar": [
+    "مستلزمات الأضاحي والشواء",
+    "ملابس وهدايا العيد",
+    "عروض السفر والإجازة"
+   ],
+   "ideas_en": [
+    "Udhiya and BBQ essentials",
+    "Eid clothes and gifts",
+    "Travel and holiday offers"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "gov-salary-20270527",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "hijri": "1448-12-21",
+   "prep_start": "2027-05-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "hijri-new-year-2027",
+   "event_id": "hijri-new-year",
+   "name_ar": "رأس السنة الهجرية",
+   "name_en": "Islamic New Year",
+   "category": "religious",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "hijri": "1449-01-01",
+   "prep_start": "2027-05-30",
+   "prep_window_days": 7,
+   "approximate": true,
+   "ideas_ar": [
+    "تقاويم ومخططات السنة الجديدة",
+    "محتوى بدايات وأهداف",
+    "تحديث هوية المتجر للموسم الجديد"
+   ],
+   "ideas_en": [
+    "New-year planners and calendars",
+    "Fresh-start and goals content",
+    "Refresh store visuals for the new season"
+   ],
+   "source_url": "https://www.ummulqura.org.sa/"
+  },
+  {
+   "uid": "citizen-account-20270610",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "hijri": "1449-01-05",
+   "prep_start": "2027-06-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "summer-break-2027",
+   "event_id": "summer-break",
+   "name_ar": "إجازة الصيف",
+   "name_en": "Summer break",
+   "category": "season",
+   "start": "2027-06-24",
+   "end": "2027-08-21",
+   "hijri": "1449-01-19",
+   "prep_start": "2027-05-25",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "منتجات السفر والرحلات",
+    "أنشطة وألعاب للأطفال في البيت",
+    "عروض منتصف الإجازة لكسر الركود"
+   ],
+   "ideas_en": [
+    "Travel and trip products",
+    "Activities and games for kids at home",
+    "Mid-break offers to fight the slowdown"
+   ],
+   "source_url": "https://www.al-madina.com/article/945890"
+  },
+  {
+   "uid": "gov-salary-20270627",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "hijri": "1449-01-22",
+   "prep_start": "2027-06-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20270711",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "hijri": "1449-02-07",
+   "prep_start": "2027-07-08",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "gov-salary-20270727",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-07-27",
+   "end": "2027-07-27",
+   "hijri": "1449-02-23",
+   "prep_start": "2027-07-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20270810",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-08-10",
+   "end": "2027-08-10",
+   "hijri": "1449-03-08",
+   "prep_start": "2027-08-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "back-to-school-2027",
+   "event_id": "back-to-school",
+   "name_ar": "العودة للمدارس",
+   "name_en": "Back to school",
+   "category": "season",
+   "start": "2027-08-22",
+   "end": "2027-09-04",
+   "hijri": "1449-03-20",
+   "prep_start": "2027-07-23",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "قوائم مستلزمات حسب المرحلة",
+    "باقات الحقيبة الكاملة",
+    "عروض الأسبوع الأول للمعلمين"
+   ],
+   "ideas_en": [
+    "Supply lists by grade",
+    "Full school-bag bundles",
+    "First-week offers for teachers"
+   ],
+   "source_url": "https://www.al-madina.com/article/945890"
+  },
+  {
+   "uid": "gov-salary-20270826",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-08-26",
+   "end": "2027-08-26",
+   "hijri": "1449-03-24",
+   "prep_start": "2027-08-23",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20270909",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-09-09",
+   "end": "2027-09-09",
+   "hijri": "1449-04-08",
+   "prep_start": "2027-09-06",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "national-day-2027",
+   "event_id": "national-day",
+   "name_ar": "اليوم الوطني",
+   "name_en": "Saudi National Day",
+   "category": "national",
+   "start": "2027-09-23",
+   "end": "2027-09-23",
+   "hijri": "1449-04-22",
+   "prep_start": "2027-08-24",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "خصم مرتبط بالرقم الوطني للسنة",
+    "تشكيلة خضراء وتغليف وطني",
+    "محتوى مشاركة العملاء بالهوية الوطنية"
+   ],
+   "ideas_en": [
+    "A discount tied to the year's national day number",
+    "Green collection and national packaging",
+    "Customer content with the national identity"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A"
+  },
+  {
+   "uid": "gov-salary-20270927",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-09-27",
+   "end": "2027-09-27",
+   "hijri": "1449-04-26",
+   "prep_start": "2027-09-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20271010",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "hijri": "1449-05-10",
+   "prep_start": "2027-10-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "gov-salary-20271027",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-10-27",
+   "end": "2027-10-27",
+   "hijri": "1449-05-27",
+   "prep_start": "2027-10-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20271110",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "hijri": "1449-06-11",
+   "prep_start": "2027-11-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "singles-day-2027",
+   "event_id": "singles-day",
+   "name_ar": "11.11",
+   "name_en": "11.11 Singles' Day",
+   "category": "commercial",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "hijri": "1449-06-12",
+   "prep_start": "2027-10-21",
+   "prep_window_days": 21,
+   "approximate": false,
+   "ideas_ar": [
+    "خصم 11% أو عروض الساعة 11",
+    "قائمة انتظار مبكرة للعملاء",
+    "تجهيز المخزون والشحن قبلها بأسبوعين"
+   ],
+   "ideas_en": [
+    "11% off or 11 o'clock deals",
+    "Early-access waitlist",
+    "Stock and shipping ready two weeks ahead"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Singles%27_Day"
+  },
+  {
+   "uid": "white-friday-2027",
+   "event_id": "white-friday",
+   "name_ar": "الجمعة البيضاء",
+   "name_en": "White Friday",
+   "category": "commercial",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "hijri": "1449-06-27",
+   "prep_start": "2027-10-27",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مبكراً لقائمة المشتركين",
+    "باقات مجمّعة بدل الخصم المباشر",
+    "تجهيز خدمة العملاء لضغط الطلبات"
+   ],
+   "ideas_en": [
+    "Early launch for subscribers",
+    "Bundles instead of flat discounts",
+    "Customer service ready for the order surge"
+   ],
+   "note_ar": "الجمعة التالية للخميس الرابع من نوفمبر — كثير من المتاجر تبدأ عروضها قبلها بأيام أو أسابيع.",
+   "note_en": "The Friday after the fourth Thursday of November — many stores start their offers days or weeks earlier.",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Friday_(shopping)"
+  },
+  {
+   "uid": "gov-salary-20271128",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "hijri": "1449-06-29",
+   "prep_start": "2027-11-25",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20271209",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2027-12-09",
+   "end": "2027-12-09",
+   "hijri": "1449-07-11",
+   "prep_start": "2027-12-06",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "double-twelve-2027",
+   "event_id": "double-twelve",
+   "name_ar": "12.12",
+   "name_en": "12.12 sale",
+   "category": "commercial",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "hijri": "1449-07-14",
+   "prep_start": "2027-11-28",
+   "prep_window_days": 14,
+   "approximate": false,
+   "ideas_ar": [
+    "تصفية مخزون نهاية السنة",
+    "عروض الهدايا قبل الإجازات",
+    "كوبون لعملاء 11.11 العائدين"
+   ],
+   "ideas_en": [
+    "Year-end stock clearance",
+    "Gift offers before the holidays",
+    "Coupon for returning 11.11 customers"
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Double_Twelve_Day"
+  },
+  {
+   "uid": "winter-2027",
+   "event_id": "winter",
+   "name_ar": "بداية الشتاء",
+   "name_en": "Winter begins",
+   "category": "season",
+   "start": "2027-12-21",
+   "end": "2028-03-19",
+   "hijri": "1449-07-23",
+   "prep_start": "2027-11-21",
+   "prep_window_days": 30,
+   "approximate": true,
+   "ideas_ar": [
+    "ملابس ومفارش شتوية",
+    "مستلزمات الكشتات والتخييم",
+    "مشروبات ساخنة وباقات الشتاء"
+   ],
+   "ideas_en": [
+    "Winter clothing and bedding",
+    "Camping and desert-trip gear",
+    "Hot drinks and winter bundles"
+   ],
+   "note_ar": "الانقلاب الشتوي فلكياً يقع بين 21 و22 ديسمبر، وتبدأ أجواء الشتاء في كثير من المناطق قبله.",
+   "note_en": "The winter solstice falls on December 21 or 22; cooler weather starts earlier in many regions.",
+   "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A"
+  },
+  {
+   "uid": "gov-salary-20271227",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2027-12-27",
+   "end": "2027-12-27",
+   "hijri": "1449-07-29",
+   "prep_start": "2027-12-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  }
+ ]
+}

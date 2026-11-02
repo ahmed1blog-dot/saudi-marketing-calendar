@@ -1,0 +1,37 @@
+/* ahmedqa.com tools identity — Tajawal + navy #0F172A + sky #0EA5E9 */
+@font-face{font-family:'Tajawal';font-weight:400;font-display:swap;src:url(/fonts/tj-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+200C-200E}
+@font-face{font-family:'Tajawal';font-weight:400;font-display:swap;src:url(/fonts/tj-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+FEFF,U+FFFD}
+@font-face{font-family:'Tajawal';font-weight:700;font-display:swap;src:url(/fonts/tj-700-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+200C-200E}
+@font-face{font-family:'Tajawal';font-weight:700;font-display:swap;src:url(/fonts/tj-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+FEFF,U+FFFD}
+@font-face{font-family:'Tajawal';font-weight:800;font-display:swap;src:url(/fonts/tj-800-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+200C-200E}
+@font-face{font-family:'Tajawal';font-weight:800;font-display:swap;src:url(/fonts/tj-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+FEFF,U+FFFD}
+
+:root{
+  --font:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --bg:#f3f6fb; --surface:#ffffff; --surface-2:#f8fafc; --text:#0f172a; --muted:#526075;
+  --border:#e2e8f0;
+  --accent:#0ea5e9; --accent-ink:#0f172a; --accent-text:#0369a1; --accent-soft:rgba(14,165,233,.12);
+  --ok:#15803d; --warn:#b45309; --err:#dc2626;
+  --c-religious:#7c3aed; --c-national:#15803d; --c-commercial:#d97706; --c-season:#0284c7; --c-payday:#db2777;
+  --radius:16px; --radius-sm:10px; --space:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px rgba(15,23,42,.06);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f172a; --surface:#16223a; --surface-2:#101b31; --text:#e9f0fa; --muted:#a3b3c9;
+    --border:#25324b; --accent-text:#38bdf8; --accent-soft:rgba(56,189,248,.14);
+    --ok:#4ade80; --warn:#fbbf24; --err:#f87171;
+    --c-religious:#a78bfa; --c-national:#4ade80; --c-commercial:#fbbf24; --c-season:#38bdf8; --c-payday:#f472b6;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f172a; --surface:#16223a; --surface-2:#101b31; --text:#e9f0fa; --muted:#a3b3c9;
+  --border:#25324b; --accent-text:#38bdf8; --accent-soft:rgba(56,189,248,.14);
+  --ok:#4ade80; --warn:#fbbf24; --err:#f87171;
+  --c-religious:#a78bfa; --c-national:#4ade80; --c-commercial:#fbbf24; --c-season:#38bdf8; --c-payday:#f472b6;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  color-scheme:dark;
+}

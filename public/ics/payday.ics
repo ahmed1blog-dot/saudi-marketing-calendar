@@ -1,0 +1,1634 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ahmed Marwan//Saudi Marketing Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:التقويم التسويقي — الرواتب والدع
+ م
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
+ ري وميلادي — مع تنبيه في بداية نافذة الت
+ حضير. ahmedqa.com
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:citizen-account-20260111@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-01-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260127@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-01-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260210@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-02-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260226@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-02-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260310@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-03-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260326@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-03-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260409@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-04-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260427@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-04-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260510@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-05-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260527@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-05-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260610@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-06-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260628@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-06-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260709@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-07-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260727@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-07-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260810@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-08-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260827@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-08-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20260910@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-09-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20260927@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-09-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20261011@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-10-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20261027@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-10-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20261110@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-11-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20261126@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-11-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20261210@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2026-12-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20261227@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2026-12-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270110@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-01-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270127@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-01-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270210@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-02-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270228@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-02-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270310@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-03-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270328@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-03-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270411@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-04-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270427@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-04-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270510@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-05-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270527@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-05-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270610@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-06-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270627@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-06-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270711@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-07-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270727@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-07-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270810@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-08-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270826@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-08-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20270909@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-09-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20270927@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-09-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20271010@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-10-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20271027@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-10-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20271110@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-11-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20271128@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-11-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20271209@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2027-12-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20271227@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2027-12-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280110@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-01-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280127@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-01-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280210@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-02-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280227@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-02-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280309@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280309
+DTEND;VALUE=DATE:20280310
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-03-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280327@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-03-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280410@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-04-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280427@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-04-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280510@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280511
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-05-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280528@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-05-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280611@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280611
+DTEND;VALUE=DATE:20280612
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-06-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280627@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-06-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280710@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280710
+DTEND;VALUE=DATE:20280711
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-07-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280727@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280727
+DTEND;VALUE=DATE:20280728
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-07-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280810@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280810
+DTEND;VALUE=DATE:20280811
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-08-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280827@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280827
+DTEND;VALUE=DATE:20280828
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-08-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20280910@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280910
+DTEND;VALUE=DATE:20280911
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-09-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20280927@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-09-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20281010@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281010
+DTEND;VALUE=DATE:20281011
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-10-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20281026@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-10-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20281109@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281109
+DTEND;VALUE=DATE:20281110
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-11-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20281127@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281127
+DTEND;VALUE=DATE:20281128
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-11-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20281210@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281210
+DTEND;VALUE=DATE:20281211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2028-12-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20281227@ahmedqa.com
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20281227
+DTEND;VALUE=DATE:20281228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2028-12-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

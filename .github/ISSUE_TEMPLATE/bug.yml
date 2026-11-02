@@ -1,0 +1,19 @@
+name: "🐞 بلاغ خطأ / Bug report"
+description: "تاريخ خاطئ أو مشكلة في الأداة / A wrong date or something broken"
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "ماذا حدث؟ / What happened?"
+      description: "إن كان تاريخاً خاطئاً فاذكر الحدث والسنة والتاريخ الصحيح / For a wrong date: event, year and the correct date"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "مصدر رسمي (إن وُجد) / Official source (if any)"
+  - type: input
+    id: env
+    attributes:
+      label: "المتصفح والجهاز / Browser and device"

@@ -1,0 +1,42 @@
+﻿uid,event_id,name_ar,name_en,category,start,end,hijri,prep_start,prep_window_days,approximate,source_url
+citizen-account-20270110,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-01-10,2027-01-10,1448-08-02,2027-01-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+gov-salary-20270127,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-01-27,2027-01-27,1448-08-19,2027-01-24,3,false,https://www.mof.gov.sa/
+ramadan-start-2027,ramadan-start,بداية رمضان,Ramadan begins,religious,2027-02-08,2027-03-09,1448-09-01,2027-01-09,30,true,https://www.ummulqura.org.sa/
+citizen-account-20270210,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-02-10,2027-02-10,1448-09-03,2027-02-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+valentines-2027,valentines,يوم الحب (موسم الهدايا),Valentine's Day (gift season),commercial,2027-02-14,2027-02-14,1448-09-07,2027-01-24,21,false,https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%A8
+founding-day-2027,founding-day,يوم التأسيس,Founding Day,national,2027-02-22,2027-02-22,1448-09-15,2027-01-23,30,false,https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3
+gov-salary-20270228,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-02-28,2027-02-28,1448-09-21,2027-02-25,3,false,https://www.mof.gov.sa/
+last-ten-nights-2027,last-ten-nights,العشر الأواخر,Last ten nights of Ramadan,religious,2027-02-28,2027-03-09,1448-09-21,2027-02-14,14,true,https://www.ummulqura.org.sa/
+eid-al-fitr-2027,eid-al-fitr,عيد الفطر,Eid al-Fitr,religious,2027-03-09,2027-03-12,1448-10-01,2027-02-16,21,true,https://www.ummulqura.org.sa/
+citizen-account-20270310,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-03-10,2027-03-10,1448-10-02,2027-03-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+flag-day-2027,flag-day,يوم العلم,Flag Day,national,2027-03-11,2027-03-11,1448-10-03,2027-02-25,14,false,https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+mothers-day-2027,mothers-day,يوم الأم,Mother's Day (Arab world),commercial,2027-03-21,2027-03-21,1448-10-13,2027-02-28,21,false,https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%85
+gov-salary-20270328,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-03-28,2027-03-28,1448-10-20,2027-03-25,3,false,https://www.mof.gov.sa/
+citizen-account-20270411,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-04-11,2027-04-11,1448-11-04,2027-04-08,3,false,https://portal.ca.gov.sa/#/landing/faqs
+gov-salary-20270427,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-04-27,2027-04-27,1448-11-20,2027-04-24,3,false,https://www.mof.gov.sa/
+citizen-account-20270510,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-05-10,2027-05-10,1448-12-04,2027-05-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+arafah-day-2027,arafah-day,يوم عرفة,Day of Arafah,religious,2027-05-15,2027-05-15,1448-12-09,2027-05-01,14,true,https://www.ummulqura.org.sa/
+eid-al-adha-2027,eid-al-adha,عيد الأضحى,Eid al-Adha,religious,2027-05-16,2027-05-19,1448-12-10,2027-04-25,21,true,https://www.ummulqura.org.sa/
+gov-salary-20270527,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-05-27,2027-05-27,1448-12-21,2027-05-24,3,false,https://www.mof.gov.sa/
+hijri-new-year-2027,hijri-new-year,رأس السنة الهجرية,Islamic New Year,religious,2027-06-06,2027-06-06,1449-01-01,2027-05-30,7,true,https://www.ummulqura.org.sa/
+citizen-account-20270610,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-06-10,2027-06-10,1449-01-05,2027-06-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+summer-break-2027,summer-break,إجازة الصيف,Summer break,season,2027-06-24,2027-08-21,1449-01-19,2027-05-25,30,false,https://www.al-madina.com/article/945890
+gov-salary-20270627,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-06-27,2027-06-27,1449-01-22,2027-06-24,3,false,https://www.mof.gov.sa/
+citizen-account-20270711,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-07-11,2027-07-11,1449-02-07,2027-07-08,3,false,https://portal.ca.gov.sa/#/landing/faqs
+gov-salary-20270727,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-07-27,2027-07-27,1449-02-23,2027-07-24,3,false,https://www.mof.gov.sa/
+citizen-account-20270810,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-08-10,2027-08-10,1449-03-08,2027-08-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+back-to-school-2027,back-to-school,العودة للمدارس,Back to school,season,2027-08-22,2027-09-04,1449-03-20,2027-07-23,30,false,https://www.al-madina.com/article/945890
+gov-salary-20270826,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-08-26,2027-08-26,1449-03-24,2027-08-23,3,false,https://www.mof.gov.sa/
+citizen-account-20270909,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-09-09,2027-09-09,1449-04-08,2027-09-06,3,false,https://portal.ca.gov.sa/#/landing/faqs
+national-day-2027,national-day,اليوم الوطني,Saudi National Day,national,2027-09-23,2027-09-23,1449-04-22,2027-08-24,30,false,https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+gov-salary-20270927,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-09-27,2027-09-27,1449-04-26,2027-09-24,3,false,https://www.mof.gov.sa/
+citizen-account-20271010,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-10-10,2027-10-10,1449-05-10,2027-10-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+gov-salary-20271027,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-10-27,2027-10-27,1449-05-27,2027-10-24,3,false,https://www.mof.gov.sa/
+citizen-account-20271110,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-11-10,2027-11-10,1449-06-11,2027-11-07,3,false,https://portal.ca.gov.sa/#/landing/faqs
+singles-day-2027,singles-day,11.11,11.11 Singles' Day,commercial,2027-11-11,2027-11-11,1449-06-12,2027-10-21,21,false,https://en.wikipedia.org/wiki/Singles%27_Day
+white-friday-2027,white-friday,الجمعة البيضاء,White Friday,commercial,2027-11-26,2027-11-26,1449-06-27,2027-10-27,30,false,https://en.wikipedia.org/wiki/Black_Friday_(shopping)
+gov-salary-20271128,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-11-28,2027-11-28,1449-06-29,2027-11-25,3,false,https://www.mof.gov.sa/
+citizen-account-20271209,citizen-account,دعم حساب المواطن,Citizen Account payment,payday,2027-12-09,2027-12-09,1449-07-11,2027-12-06,3,false,https://portal.ca.gov.sa/#/landing/faqs
+double-twelve-2027,double-twelve,12.12,12.12 sale,commercial,2027-12-12,2027-12-12,1449-07-14,2027-11-28,14,false,https://en.wikipedia.org/wiki/Double_Twelve_Day
+winter-2027,winter,بداية الشتاء,Winter begins,season,2027-12-21,2028-03-19,1449-07-23,2027-11-21,30,true,https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
+gov-salary-20271227,gov-salary,رواتب موظفي الدولة,Government salaries,payday,2027-12-27,2027-12-27,1449-07-29,2027-12-24,3,false,https://www.mof.gov.sa/
