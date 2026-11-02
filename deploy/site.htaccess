@@ -1,0 +1,20 @@
+# Saudi Marketing Calendar — static files (scoped to this folder only)
+DirectoryIndex index.html
+
+# The root .htaccess denies *.json site-wide; these calendar files are public open data.
+<FilesMatch "^(index|calendar-[0-9]{4})\.json$">
+  Require all granted
+</FilesMatch>
+
+AddType text/calendar .ics
+AddType text/csv .csv
+AddCharset utf-8 .ics .csv .json
+<IfModule mod_headers.c>
+  <FilesMatch "\.(ics|json|csv)$">
+    Header set Cache-Control "public, max-age=3600"
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|svg|png|js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
