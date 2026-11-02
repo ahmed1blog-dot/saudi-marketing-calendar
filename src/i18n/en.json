@@ -82,5 +82,34 @@
     "openSource": "Open source under the MIT licence"
   },
   "loadError": "Couldn't load the data. Refresh the page.",
-  "sep": ", "
+  "sep": ", ",
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "Is it free?",
+        "a": "Yes — completely free and open source under the MIT licence, with no accounts or ads."
+      },
+      {
+        "q": "How do I add the seasons to my iPhone calendar?",
+        "a": "Tap \"Apple / Outlook\" in the subscribe panel, then \"Subscribe\". The calendar updates itself."
+      },
+      {
+        "q": "Are Ramadan and Eid dates exact?",
+        "a": "They're computed with the official Umm al-Qura calendar, but religious occasions are set by moon sighting, so they can shift by one day."
+      },
+      {
+        "q": "When do I get the alert?",
+        "a": "When each season's prep window opens — for example 30 days before Ramadan — so your campaign is ready on time."
+      },
+      {
+        "q": "Can I use the data in my store or app?",
+        "a": "Yes. The JSON, CSV and ICS files are open and can be linked directly."
+      },
+      {
+        "q": "How do the seasons update each year?",
+        "a": "The data regenerates automatically every 1 January for the current year and the next two."
+      }
+    ]
+  }
 }

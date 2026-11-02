@@ -3,6 +3,8 @@ import './styles/base.css';
 import { todayInRiyadh } from './core/dates.ts';
 import { CATEGORIES, type Category, type Occurrence } from './core/rules.ts';
 import family from './data/tools-family.json';
+import ar from './i18n/ar.json';
+import en from './i18n/en.json';
 import { append, h, icon, ICONS } from './ui/dom.ts';
 import { catLabel, getLang, setLang, t, type Lang } from './ui/i18n.ts';
 import { renderSubscribe } from './ui/subscribe.ts';
@@ -148,6 +150,16 @@ function howItWorks(): HTMLElement {
   );
 }
 
+function faq(): HTMLElement {
+  const items = (getLang() === 'ar' ? ar : en).faq.items;
+  return h(
+    'section',
+    { 'aria-labelledby': 'faq-title' },
+    h('h2', { id: 'faq-title' }, t('faq.title')),
+    h('div', { class: 'faq' }, ...items.map((i) => h('details', {}, h('summary', {}, i.q), h('p', {}, i.a)))),
+  );
+}
+
 function footer(): HTMLElement {
   const others = family.filter((f) => (f as { live?: boolean }).live && f.slug !== SLUG);
   return h(
@@ -184,6 +196,7 @@ function render(): void {
     ),
     renderSubscribe(all(), state.years),
     howItWorks(),
+    faq(),
   );
   app.replaceChildren();
   append(app, [h('a', { class: 'skip', href: '#main' }, t('skip')), header(), main, footer()]);
