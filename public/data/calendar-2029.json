@@ -1,18 +1,18 @@
 {
- "year": 2026,
- "generated": "2026-11-02",
- "count": 41,
+ "year": 2029,
+ "generated": "2027-01-01",
+ "count": 39,
  "events": [
   {
-   "uid": "citizen-account-20260111",
+   "uid": "citizen-account-20290110",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-01-11",
-   "end": "2026-01-11",
-   "hijri": "1447-07-22",
-   "prep_start": "2026-01-08",
+   "start": "2029-01-10",
+   "end": "2029-01-10",
+   "hijri": "1450-08-25",
+   "prep_start": "2029-01-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -30,91 +30,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "gov-salary-20260127",
-   "event_id": "gov-salary",
-   "name_ar": "رواتب موظفي الدولة",
-   "name_en": "Government salaries",
-   "category": "payday",
-   "start": "2026-01-27",
-   "end": "2026-01-27",
-   "hijri": "1447-08-08",
-   "prep_start": "2026-01-24",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "إطلاق العروض مساء يوم الراتب",
-    "تذكير السلة المتروكة بعد الراتب",
-    "منتجات الشراء المتكرر الشهري"
-   ],
-   "ideas_en": [
-    "Launch offers on payday evening",
-    "Abandoned-cart reminders after payday",
-    "Monthly repeat-purchase products"
-   ],
-   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
-   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
-   "source_url": "https://www.mof.gov.sa/"
-  },
-  {
-   "uid": "citizen-account-20260210",
-   "event_id": "citizen-account",
-   "name_ar": "دعم حساب المواطن",
-   "name_en": "Citizen Account payment",
-   "category": "payday",
-   "start": "2026-02-10",
-   "end": "2026-02-10",
-   "hijri": "1447-08-22",
-   "prep_start": "2026-02-07",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "عروض الأساسيات والمنزل",
-    "باقات توفير عائلية",
-    "تقسيط بدون فوائد"
-   ],
-   "ideas_en": [
-    "Home and essentials offers",
-    "Family saver bundles",
-    "Interest-free instalments"
-   ],
-   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
-   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
-   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
-  },
-  {
-   "uid": "valentines-2026",
-   "event_id": "valentines",
-   "name_ar": "يوم الحب (موسم الهدايا)",
-   "name_en": "Valentine's Day (gift season)",
-   "category": "commercial",
-   "start": "2026-02-14",
-   "end": "2026-02-14",
-   "hijri": "1447-08-26",
-   "prep_start": "2026-01-24",
-   "prep_window_days": 21,
-   "approximate": false,
-   "ideas_ar": [
-    "بوكسات هدايا جاهزة",
-    "بطاقة إهداء مكتوبة مجاناً",
-    "توصيل في نفس اليوم"
-   ],
-   "ideas_en": [
-    "Ready-made gift boxes",
-    "Free handwritten gift card",
-    "Same-day delivery"
-   ],
-   "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%A8"
-  },
-  {
-   "uid": "ramadan-start-2026",
+   "uid": "ramadan-start-2029",
    "event_id": "ramadan-start",
    "name_ar": "بداية رمضان",
    "name_en": "Ramadan begins",
    "category": "religious",
-   "start": "2026-02-18",
-   "end": "2026-03-19",
-   "hijri": "1447-09-01",
-   "prep_start": "2026-01-19",
+   "start": "2029-01-16",
+   "end": "2029-02-14",
+   "hijri": "1450-09-01",
+   "prep_start": "2028-12-17",
    "prep_window_days": 30,
    "approximate": true,
    "ideas_ar": [
@@ -130,39 +54,15 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "founding-day-2026",
-   "event_id": "founding-day",
-   "name_ar": "يوم التأسيس",
-   "name_en": "Founding Day",
-   "category": "national",
-   "start": "2026-02-22",
-   "end": "2026-02-22",
-   "hijri": "1447-09-05",
-   "prep_start": "2026-01-23",
-   "prep_window_days": 30,
-   "approximate": false,
-   "ideas_ar": [
-    "تغليف وهوية مستوحاة من 1727م",
-    "منتجات تراثية وقطع محدودة",
-    "محتوى عن قصة الدولة السعودية الأولى"
-   ],
-   "ideas_en": [
-    "Packaging inspired by 1727",
-    "Heritage products and limited editions",
-    "Stories about the first Saudi state"
-   ],
-   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3"
-  },
-  {
-   "uid": "gov-salary-20260226",
+   "uid": "gov-salary-20290128",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-02-26",
-   "end": "2026-02-26",
-   "hijri": "1447-09-09",
-   "prep_start": "2026-02-23",
+   "start": "2029-01-28",
+   "end": "2029-01-28",
+   "hijri": "1450-09-13",
+   "prep_start": "2029-01-25",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -180,41 +80,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260310",
-   "event_id": "citizen-account",
-   "name_ar": "دعم حساب المواطن",
-   "name_en": "Citizen Account payment",
-   "category": "payday",
-   "start": "2026-03-10",
-   "end": "2026-03-10",
-   "hijri": "1447-09-21",
-   "prep_start": "2026-03-07",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "عروض الأساسيات والمنزل",
-    "باقات توفير عائلية",
-    "تقسيط بدون فوائد"
-   ],
-   "ideas_en": [
-    "Home and essentials offers",
-    "Family saver bundles",
-    "Interest-free instalments"
-   ],
-   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
-   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
-   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
-  },
-  {
-   "uid": "last-ten-nights-2026",
+   "uid": "last-ten-nights-2029",
    "event_id": "last-ten-nights",
    "name_ar": "العشر الأواخر",
    "name_en": "Last ten nights of Ramadan",
    "category": "religious",
-   "start": "2026-03-10",
-   "end": "2026-03-19",
-   "hijri": "1447-09-21",
-   "prep_start": "2026-02-24",
+   "start": "2029-02-05",
+   "end": "2029-02-14",
+   "hijri": "1450-09-21",
+   "prep_start": "2029-01-22",
    "prep_window_days": 14,
    "approximate": true,
    "ideas_ar": [
@@ -230,39 +104,41 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "flag-day-2026",
-   "event_id": "flag-day",
-   "name_ar": "يوم العلم",
-   "name_en": "Flag Day",
-   "category": "national",
-   "start": "2026-03-11",
-   "end": "2026-03-11",
-   "hijri": "1447-09-22",
-   "prep_start": "2026-02-25",
-   "prep_window_days": 14,
+   "uid": "citizen-account-20290211",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2029-02-11",
+   "end": "2029-02-11",
+   "hijri": "1450-09-27",
+   "prep_start": "2029-02-08",
+   "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
-    "لمسة خضراء على المنتجات والتغليف",
-    "محتوى عن معاني العلم",
-    "إصدار خاص بكمية محدودة"
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
    ],
    "ideas_en": [
-    "A green touch on products and packaging",
-    "Content on what the flag stands for",
-    "Limited special edition"
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
    ],
-   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)"
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "eid-al-fitr-2026",
+   "uid": "eid-al-fitr-2029",
    "event_id": "eid-al-fitr",
    "name_ar": "عيد الفطر",
    "name_en": "Eid al-Fitr",
    "category": "religious",
-   "start": "2026-03-20",
-   "end": "2026-03-23",
-   "hijri": "1447-10-01",
-   "prep_start": "2026-02-27",
+   "start": "2029-02-14",
+   "end": "2029-02-17",
+   "hijri": "1450-10-01",
+   "prep_start": "2029-01-24",
    "prep_window_days": 21,
    "approximate": true,
    "ideas_ar": [
@@ -278,15 +154,139 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "mothers-day-2026",
+   "uid": "valentines-2029",
+   "event_id": "valentines",
+   "name_ar": "يوم الحب (موسم الهدايا)",
+   "name_en": "Valentine's Day (gift season)",
+   "category": "commercial",
+   "start": "2029-02-14",
+   "end": "2029-02-14",
+   "hijri": "1450-10-01",
+   "prep_start": "2029-01-24",
+   "prep_window_days": 21,
+   "approximate": false,
+   "ideas_ar": [
+    "بوكسات هدايا جاهزة",
+    "بطاقة إهداء مكتوبة مجاناً",
+    "توصيل في نفس اليوم"
+   ],
+   "ideas_en": [
+    "Ready-made gift boxes",
+    "Free handwritten gift card",
+    "Same-day delivery"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%A8"
+  },
+  {
+   "uid": "founding-day-2029",
+   "event_id": "founding-day",
+   "name_ar": "يوم التأسيس",
+   "name_en": "Founding Day",
+   "category": "national",
+   "start": "2029-02-22",
+   "end": "2029-02-22",
+   "hijri": "1450-10-09",
+   "prep_start": "2029-01-23",
+   "prep_window_days": 30,
+   "approximate": false,
+   "ideas_ar": [
+    "تغليف وهوية مستوحاة من 1727م",
+    "منتجات تراثية وقطع محدودة",
+    "محتوى عن قصة الدولة السعودية الأولى"
+   ],
+   "ideas_en": [
+    "Packaging inspired by 1727",
+    "Heritage products and limited editions",
+    "Stories about the first Saudi state"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3"
+  },
+  {
+   "uid": "gov-salary-20290227",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2029-02-27",
+   "end": "2029-02-27",
+   "hijri": "1450-10-14",
+   "prep_start": "2029-02-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20290311",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2029-03-11",
+   "end": "2029-03-11",
+   "hijri": "1450-10-26",
+   "prep_start": "2029-03-08",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "flag-day-2029",
+   "event_id": "flag-day",
+   "name_ar": "يوم العلم",
+   "name_en": "Flag Day",
+   "category": "national",
+   "start": "2029-03-11",
+   "end": "2029-03-11",
+   "hijri": "1450-10-26",
+   "prep_start": "2029-02-25",
+   "prep_window_days": 14,
+   "approximate": false,
+   "ideas_ar": [
+    "لمسة خضراء على المنتجات والتغليف",
+    "محتوى عن معاني العلم",
+    "إصدار خاص بكمية محدودة"
+   ],
+   "ideas_en": [
+    "A green touch on products and packaging",
+    "Content on what the flag stands for",
+    "Limited special edition"
+   ],
+   "source_url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)"
+  },
+  {
+   "uid": "mothers-day-2029",
    "event_id": "mothers-day",
    "name_ar": "يوم الأم",
    "name_en": "Mother's Day (Arab world)",
    "category": "commercial",
-   "start": "2026-03-21",
-   "end": "2026-03-21",
-   "hijri": "1447-10-02",
-   "prep_start": "2026-02-28",
+   "start": "2029-03-21",
+   "end": "2029-03-21",
+   "hijri": "1450-11-06",
+   "prep_start": "2029-02-28",
    "prep_window_days": 21,
    "approximate": false,
    "ideas_ar": [
@@ -302,15 +302,15 @@
    "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%85"
   },
   {
-   "uid": "gov-salary-20260326",
+   "uid": "gov-salary-20290327",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-03-26",
-   "end": "2026-03-26",
-   "hijri": "1447-10-07",
-   "prep_start": "2026-03-23",
+   "start": "2029-03-27",
+   "end": "2029-03-27",
+   "hijri": "1450-11-12",
+   "prep_start": "2029-03-24",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -328,15 +328,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260409",
+   "uid": "citizen-account-20290410",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-04-09",
-   "end": "2026-04-09",
-   "hijri": "1447-10-21",
-   "prep_start": "2026-04-06",
+   "start": "2029-04-10",
+   "end": "2029-04-10",
+   "hijri": "1450-11-26",
+   "prep_start": "2029-04-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -354,67 +354,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "gov-salary-20260427",
-   "event_id": "gov-salary",
-   "name_ar": "رواتب موظفي الدولة",
-   "name_en": "Government salaries",
-   "category": "payday",
-   "start": "2026-04-27",
-   "end": "2026-04-27",
-   "hijri": "1447-11-10",
-   "prep_start": "2026-04-24",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "إطلاق العروض مساء يوم الراتب",
-    "تذكير السلة المتروكة بعد الراتب",
-    "منتجات الشراء المتكرر الشهري"
-   ],
-   "ideas_en": [
-    "Launch offers on payday evening",
-    "Abandoned-cart reminders after payday",
-    "Monthly repeat-purchase products"
-   ],
-   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
-   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
-   "source_url": "https://www.mof.gov.sa/"
-  },
-  {
-   "uid": "citizen-account-20260510",
-   "event_id": "citizen-account",
-   "name_ar": "دعم حساب المواطن",
-   "name_en": "Citizen Account payment",
-   "category": "payday",
-   "start": "2026-05-10",
-   "end": "2026-05-10",
-   "hijri": "1447-11-23",
-   "prep_start": "2026-05-07",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "عروض الأساسيات والمنزل",
-    "باقات توفير عائلية",
-    "تقسيط بدون فوائد"
-   ],
-   "ideas_en": [
-    "Home and essentials offers",
-    "Family saver bundles",
-    "Interest-free instalments"
-   ],
-   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
-   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
-   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
-  },
-  {
-   "uid": "arafah-day-2026",
+   "uid": "arafah-day-2029",
    "event_id": "arafah-day",
    "name_ar": "يوم عرفة",
    "name_en": "Day of Arafah",
    "category": "religious",
-   "start": "2026-05-26",
-   "end": "2026-05-26",
-   "hijri": "1447-12-09",
-   "prep_start": "2026-05-12",
+   "start": "2029-04-23",
+   "end": "2029-04-23",
+   "hijri": "1450-12-09",
+   "prep_start": "2029-04-09",
    "prep_window_days": 14,
    "approximate": true,
    "ideas_ar": [
@@ -430,15 +378,15 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "eid-al-adha-2026",
+   "uid": "eid-al-adha-2029",
    "event_id": "eid-al-adha",
    "name_ar": "عيد الأضحى",
    "name_en": "Eid al-Adha",
    "category": "religious",
-   "start": "2026-05-27",
-   "end": "2026-05-30",
-   "hijri": "1447-12-10",
-   "prep_start": "2026-05-06",
+   "start": "2029-04-24",
+   "end": "2029-04-27",
+   "hijri": "1450-12-10",
+   "prep_start": "2029-04-03",
    "prep_window_days": 21,
    "approximate": true,
    "ideas_ar": [
@@ -454,15 +402,15 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "gov-salary-20260527",
+   "uid": "gov-salary-20290426",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-05-27",
-   "end": "2026-05-27",
-   "hijri": "1447-12-10",
-   "prep_start": "2026-05-24",
+   "start": "2029-04-26",
+   "end": "2029-04-26",
+   "hijri": "1450-12-12",
+   "prep_start": "2029-04-23",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -480,15 +428,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260610",
+   "uid": "citizen-account-20290510",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-06-10",
-   "end": "2026-06-10",
-   "hijri": "1447-12-24",
-   "prep_start": "2026-06-07",
+   "start": "2029-05-10",
+   "end": "2029-05-10",
+   "hijri": "1450-12-26",
+   "prep_start": "2029-05-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -506,15 +454,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "hijri-new-year-2026",
+   "uid": "hijri-new-year-2029",
    "event_id": "hijri-new-year",
    "name_ar": "رأس السنة الهجرية",
    "name_en": "Islamic New Year",
    "category": "religious",
-   "start": "2026-06-16",
-   "end": "2026-06-16",
-   "hijri": "1448-01-01",
-   "prep_start": "2026-06-09",
+   "start": "2029-05-14",
+   "end": "2029-05-14",
+   "hijri": "1451-01-01",
+   "prep_start": "2029-05-07",
    "prep_window_days": 7,
    "approximate": true,
    "ideas_ar": [
@@ -530,39 +478,15 @@
    "source_url": "https://www.ummulqura.org.sa/"
   },
   {
-   "uid": "summer-break-2026",
-   "event_id": "summer-break",
-   "name_ar": "إجازة الصيف",
-   "name_en": "Summer break",
-   "category": "season",
-   "start": "2026-06-25",
-   "end": "2026-08-22",
-   "hijri": "1448-01-10",
-   "prep_start": "2026-05-26",
-   "prep_window_days": 30,
-   "approximate": false,
-   "ideas_ar": [
-    "منتجات السفر والرحلات",
-    "أنشطة وألعاب للأطفال في البيت",
-    "عروض منتصف الإجازة لكسر الركود"
-   ],
-   "ideas_en": [
-    "Travel and trip products",
-    "Activities and games for kids at home",
-    "Mid-break offers to fight the slowdown"
-   ],
-   "source_url": "https://www.al-madina.com/article/945890"
-  },
-  {
-   "uid": "gov-salary-20260628",
+   "uid": "gov-salary-20290527",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-06-28",
-   "end": "2026-06-28",
-   "hijri": "1448-01-13",
-   "prep_start": "2026-06-25",
+   "start": "2029-05-27",
+   "end": "2029-05-27",
+   "hijri": "1451-01-14",
+   "prep_start": "2029-05-24",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -580,15 +504,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260709",
+   "uid": "citizen-account-20290610",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-07-09",
-   "end": "2026-07-09",
-   "hijri": "1448-01-24",
-   "prep_start": "2026-07-06",
+   "start": "2029-06-10",
+   "end": "2029-06-10",
+   "hijri": "1451-01-28",
+   "prep_start": "2029-06-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -606,15 +530,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "gov-salary-20260727",
+   "uid": "gov-salary-20290627",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-07-27",
-   "end": "2026-07-27",
-   "hijri": "1448-02-13",
-   "prep_start": "2026-07-24",
+   "start": "2029-06-27",
+   "end": "2029-06-27",
+   "hijri": "1451-02-15",
+   "prep_start": "2029-06-24",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -632,15 +556,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260810",
+   "uid": "citizen-account-20290710",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-08-10",
-   "end": "2026-08-10",
-   "hijri": "1448-02-27",
-   "prep_start": "2026-08-07",
+   "start": "2029-07-10",
+   "end": "2029-07-10",
+   "hijri": "1451-02-28",
+   "prep_start": "2029-07-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -658,39 +582,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "back-to-school-2026",
-   "event_id": "back-to-school",
-   "name_ar": "العودة للمدارس",
-   "name_en": "Back to school",
-   "category": "season",
-   "start": "2026-08-23",
-   "end": "2026-09-05",
-   "hijri": "1448-03-10",
-   "prep_start": "2026-07-24",
-   "prep_window_days": 30,
-   "approximate": false,
-   "ideas_ar": [
-    "قوائم مستلزمات حسب المرحلة",
-    "باقات الحقيبة الكاملة",
-    "عروض الأسبوع الأول للمعلمين"
-   ],
-   "ideas_en": [
-    "Supply lists by grade",
-    "Full school-bag bundles",
-    "First-week offers for teachers"
-   ],
-   "source_url": "https://www.al-madina.com/article/945890"
-  },
-  {
-   "uid": "gov-salary-20260827",
+   "uid": "gov-salary-20290726",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-08-27",
-   "end": "2026-08-27",
-   "hijri": "1448-03-14",
-   "prep_start": "2026-08-24",
+   "start": "2029-07-26",
+   "end": "2029-07-26",
+   "hijri": "1451-03-14",
+   "prep_start": "2029-07-23",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -708,15 +608,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20260910",
+   "uid": "citizen-account-20290809",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-09-10",
-   "end": "2026-09-10",
-   "hijri": "1448-03-28",
-   "prep_start": "2026-09-07",
+   "start": "2029-08-09",
+   "end": "2029-08-09",
+   "hijri": "1451-03-28",
+   "prep_start": "2029-08-06",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -734,15 +634,67 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "national-day-2026",
+   "uid": "gov-salary-20290827",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2029-08-27",
+   "end": "2029-08-27",
+   "hijri": "1451-04-16",
+   "prep_start": "2029-08-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20290910",
+   "event_id": "citizen-account",
+   "name_ar": "دعم حساب المواطن",
+   "name_en": "Citizen Account payment",
+   "category": "payday",
+   "start": "2029-09-10",
+   "end": "2029-09-10",
+   "hijri": "1451-05-01",
+   "prep_start": "2029-09-07",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "عروض الأساسيات والمنزل",
+    "باقات توفير عائلية",
+    "تقسيط بدون فوائد"
+   ],
+   "ideas_en": [
+    "Home and essentials offers",
+    "Family saver bundles",
+    "Interest-free instalments"
+   ],
+   "note_ar": "يوم 10 من كل شهر ميلادي حسب الأسئلة الشائعة للبرنامج. الجمعة ← الخميس قبله، والسبت ← الأحد بعده.",
+   "note_en": "The 10th of every Gregorian month per the programme FAQ. Friday → the Thursday before; Saturday → the Sunday after.",
+   "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
+  },
+  {
+   "uid": "national-day-2029",
    "event_id": "national-day",
    "name_ar": "اليوم الوطني",
    "name_en": "Saudi National Day",
    "category": "national",
-   "start": "2026-09-23",
-   "end": "2026-09-23",
-   "hijri": "1448-04-12",
-   "prep_start": "2026-08-24",
+   "start": "2029-09-23",
+   "end": "2029-09-23",
+   "hijri": "1451-05-14",
+   "prep_start": "2029-08-24",
    "prep_window_days": 30,
    "approximate": false,
    "ideas_ar": [
@@ -758,15 +710,15 @@
    "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A"
   },
   {
-   "uid": "gov-salary-20260927",
+   "uid": "gov-salary-20290927",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-09-27",
-   "end": "2026-09-27",
-   "hijri": "1448-04-16",
-   "prep_start": "2026-09-24",
+   "start": "2029-09-27",
+   "end": "2029-09-27",
+   "hijri": "1451-05-18",
+   "prep_start": "2029-09-24",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -784,15 +736,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20261011",
+   "uid": "citizen-account-20291010",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-10-11",
-   "end": "2026-10-11",
-   "hijri": "1448-04-30",
-   "prep_start": "2026-10-08",
+   "start": "2029-10-10",
+   "end": "2029-10-10",
+   "hijri": "1451-06-02",
+   "prep_start": "2029-10-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -810,15 +762,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "gov-salary-20261027",
+   "uid": "gov-salary-20291028",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "hijri": "1448-05-16",
-   "prep_start": "2026-10-24",
+   "start": "2029-10-28",
+   "end": "2029-10-28",
+   "hijri": "1451-06-20",
+   "prep_start": "2029-10-25",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -836,15 +788,15 @@
    "source_url": "https://www.mof.gov.sa/"
   },
   {
-   "uid": "citizen-account-20261110",
+   "uid": "citizen-account-20291111",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-11-10",
-   "end": "2026-11-10",
-   "hijri": "1448-05-30",
-   "prep_start": "2026-11-07",
+   "start": "2029-11-11",
+   "end": "2029-11-11",
+   "hijri": "1451-07-04",
+   "prep_start": "2029-11-08",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -862,15 +814,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "singles-day-2026",
+   "uid": "singles-day-2029",
    "event_id": "singles-day",
    "name_ar": "11.11",
    "name_en": "11.11 Singles' Day",
    "category": "commercial",
-   "start": "2026-11-11",
-   "end": "2026-11-11",
-   "hijri": "1448-06-01",
-   "prep_start": "2026-10-21",
+   "start": "2029-11-11",
+   "end": "2029-11-11",
+   "hijri": "1451-07-04",
+   "prep_start": "2029-10-21",
    "prep_window_days": 21,
    "approximate": false,
    "ideas_ar": [
@@ -886,41 +838,15 @@
    "source_url": "https://en.wikipedia.org/wiki/Singles%27_Day"
   },
   {
-   "uid": "gov-salary-20261126",
-   "event_id": "gov-salary",
-   "name_ar": "رواتب موظفي الدولة",
-   "name_en": "Government salaries",
-   "category": "payday",
-   "start": "2026-11-26",
-   "end": "2026-11-26",
-   "hijri": "1448-06-16",
-   "prep_start": "2026-11-23",
-   "prep_window_days": 3,
-   "approximate": false,
-   "ideas_ar": [
-    "إطلاق العروض مساء يوم الراتب",
-    "تذكير السلة المتروكة بعد الراتب",
-    "منتجات الشراء المتكرر الشهري"
-   ],
-   "ideas_en": [
-    "Launch offers on payday evening",
-    "Abandoned-cart reminders after payday",
-    "Monthly repeat-purchase products"
-   ],
-   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
-   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
-   "source_url": "https://www.mof.gov.sa/"
-  },
-  {
-   "uid": "white-friday-2026",
+   "uid": "white-friday-2029",
    "event_id": "white-friday",
    "name_ar": "الجمعة البيضاء",
    "name_en": "White Friday",
    "category": "commercial",
-   "start": "2026-11-27",
-   "end": "2026-11-27",
-   "hijri": "1448-06-17",
-   "prep_start": "2026-10-28",
+   "start": "2029-11-23",
+   "end": "2029-11-23",
+   "hijri": "1451-07-16",
+   "prep_start": "2029-10-24",
    "prep_window_days": 30,
    "approximate": false,
    "ideas_ar": [
@@ -938,15 +864,41 @@
    "source_url": "https://en.wikipedia.org/wiki/Black_Friday_(shopping)"
   },
   {
-   "uid": "citizen-account-20261210",
+   "uid": "gov-salary-20291127",
+   "event_id": "gov-salary",
+   "name_ar": "رواتب موظفي الدولة",
+   "name_en": "Government salaries",
+   "category": "payday",
+   "start": "2029-11-27",
+   "end": "2029-11-27",
+   "hijri": "1451-07-20",
+   "prep_start": "2029-11-24",
+   "prep_window_days": 3,
+   "approximate": false,
+   "ideas_ar": [
+    "إطلاق العروض مساء يوم الراتب",
+    "تذكير السلة المتروكة بعد الراتب",
+    "منتجات الشراء المتكرر الشهري"
+   ],
+   "ideas_en": [
+    "Launch offers on payday evening",
+    "Abandoned-cart reminders after payday",
+    "Monthly repeat-purchase products"
+   ],
+   "note_ar": "يوم 27 من كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس قبله، والسبت ← الأحد بعده. قد تُقدَّم استثنائياً قبل الأعياد.",
+   "note_en": "The 27th of every Gregorian month (2018 directive). Friday → the Thursday before; Saturday → the Sunday after. May come early before Eid.",
+   "source_url": "https://www.mof.gov.sa/"
+  },
+  {
+   "uid": "citizen-account-20291210",
    "event_id": "citizen-account",
    "name_ar": "دعم حساب المواطن",
    "name_en": "Citizen Account payment",
    "category": "payday",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "hijri": "1448-07-01",
-   "prep_start": "2026-12-07",
+   "start": "2029-12-10",
+   "end": "2029-12-10",
+   "hijri": "1451-08-04",
+   "prep_start": "2029-12-07",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [
@@ -964,15 +916,15 @@
    "source_url": "https://portal.ca.gov.sa/#/landing/faqs"
   },
   {
-   "uid": "double-twelve-2026",
+   "uid": "double-twelve-2029",
    "event_id": "double-twelve",
    "name_ar": "12.12",
    "name_en": "12.12 sale",
    "category": "commercial",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "hijri": "1448-07-03",
-   "prep_start": "2026-11-28",
+   "start": "2029-12-12",
+   "end": "2029-12-12",
+   "hijri": "1451-08-06",
+   "prep_start": "2029-11-28",
    "prep_window_days": 14,
    "approximate": false,
    "ideas_ar": [
@@ -988,15 +940,15 @@
    "source_url": "https://en.wikipedia.org/wiki/Double_Twelve_Day"
   },
   {
-   "uid": "winter-2026",
+   "uid": "winter-2029",
    "event_id": "winter",
    "name_ar": "بداية الشتاء",
    "name_en": "Winter begins",
    "category": "season",
-   "start": "2026-12-21",
-   "end": "2027-03-20",
-   "hijri": "1448-07-12",
-   "prep_start": "2026-11-21",
+   "start": "2029-12-21",
+   "end": "2030-03-20",
+   "hijri": "1451-08-15",
+   "prep_start": "2029-11-21",
    "prep_window_days": 30,
    "approximate": true,
    "ideas_ar": [
@@ -1014,15 +966,15 @@
    "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A"
   },
   {
-   "uid": "gov-salary-20261227",
+   "uid": "gov-salary-20291227",
    "event_id": "gov-salary",
    "name_ar": "رواتب موظفي الدولة",
    "name_en": "Government salaries",
    "category": "payday",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "hijri": "1448-07-18",
-   "prep_start": "2026-12-24",
+   "start": "2029-12-27",
+   "end": "2029-12-27",
+   "hijri": "1451-08-21",
+   "prep_start": "2029-12-24",
    "prep_window_days": 3,
    "approximate": false,
    "ideas_ar": [

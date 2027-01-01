@@ -12,114 +12,8 @@ X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
-UID:valentines-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260214
-DTEND;VALUE=DATE:20260215
-SUMMARY:يوم الحب (موسم الهدايا)
-DESCRIPTION:ابدأ التحضير: 2026-01-24 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• بوكسات هدايا جاهزة\n• بط
- اقة إهداء مكتوبة مجاناً\n• توصيل في نفس ا
- ليوم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%
- D8%A7%D9%84%D8%AD%D8%A8
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%
- A8
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم الحب (موسم الهد
- ايا)
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mothers-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-SUMMARY:يوم الأم
-DESCRIPTION:ابدأ التحضير: 2026-02-28 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• دليل هدايا حسب الميزاني
- ة\n• تغليف هدايا مجاني\n• قصص العملاء مع 
- أمهاتهم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D
- 8%AF_%D8%A7%D9%84%D8%A3%D9%85
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%
- 85
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم الأم
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:singles-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:11.11
-DESCRIPTION:ابدأ التحضير: 2026-10-21 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• خصم 11% أو عروض الساعة 11\n
- • قائمة انتظار مبكرة للعملاء\n• تجهيز ال
- مخزون والشحن قبلها بأسبوعين\nالمصدر: https:/
- /en.wikipedia.org/wiki/Singles%27_Day
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Singles%27_Day
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ 11.11
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:white-friday-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:الجمعة البيضاء
-DESCRIPTION:ابدأ التحضير: 2026-10-28 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• إطلاق العروض مبكراً لقا
- ئمة المشتركين\n• باقات مجمّعة بدل الخصم 
- المباشر\n• تجهيز خدمة العملاء لضغط الطلب
- ات\nالجمعة التالية للخميس الرابع من نوفم
- بر — كثير من المتاجر تبدأ عروضها قبلها ب
- أيام أو أسابيع.\nالمصدر: https://en.wikipedia.org/wiki/B
- lack_Friday_(shopping)
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Black_Friday_(shopping)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ الجمعة البيضاء
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:double-twelve-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:12.12
-DESCRIPTION:ابدأ التحضير: 2026-11-28 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• تصفية مخزون نهاية السنة\
- n• عروض الهدايا قبل الإجازات\n• كوبون لع
- ملاء 11.11 العائدين\nالمصدر: https://en.wikipedia.org/wi
- ki/Double_Twelve_Day
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Double_Twelve_Day
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ 12.12
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:valentines-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:يوم الحب (موسم الهدايا)
@@ -141,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mothers-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:يوم الأم
@@ -162,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:singles-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:11.11
@@ -182,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:white-friday-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:الجمعة البيضاء
@@ -205,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:double-twelve-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:12.12
@@ -225,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:valentines-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280214
 DTEND;VALUE=DATE:20280215
 SUMMARY:يوم الحب (موسم الهدايا)
@@ -247,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mothers-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280322
 SUMMARY:يوم الأم
@@ -268,7 +162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:singles-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281111
 DTEND;VALUE=DATE:20281112
 SUMMARY:11.11
@@ -288,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:white-friday-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281124
 DTEND;VALUE=DATE:20281125
 SUMMARY:الجمعة البيضاء
@@ -311,11 +205,117 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:double-twelve-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281212
 DTEND;VALUE=DATE:20281213
 SUMMARY:12.12
 DESCRIPTION:ابدأ التحضير: 2028-11-28 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• تصفية مخزون نهاية السنة\
+ n• عروض الهدايا قبل الإجازات\n• كوبون لع
+ ملاء 11.11 العائدين\nالمصدر: https://en.wikipedia.org/wi
+ ki/Double_Twelve_Day
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Double_Twelve_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ 12.12
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:valentines-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290215
+SUMMARY:يوم الحب (موسم الهدايا)
+DESCRIPTION:ابدأ التحضير: 2029-01-24 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• بوكسات هدايا جاهزة\n• بط
+ اقة إهداء مكتوبة مجاناً\n• توصيل في نفس ا
+ ليوم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%
+ D8%A7%D9%84%D8%AD%D8%A8
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%
+ A8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم الحب (موسم الهد
+ ايا)
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mothers-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290321
+DTEND;VALUE=DATE:20290322
+SUMMARY:يوم الأم
+DESCRIPTION:ابدأ التحضير: 2029-02-28 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• دليل هدايا حسب الميزاني
+ ة\n• تغليف هدايا مجاني\n• قصص العملاء مع 
+ أمهاتهم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D
+ 8%AF_%D8%A7%D9%84%D8%A3%D9%85
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%
+ 85
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم الأم
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:singles-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291111
+DTEND;VALUE=DATE:20291112
+SUMMARY:11.11
+DESCRIPTION:ابدأ التحضير: 2029-10-21 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• خصم 11% أو عروض الساعة 11\n
+ • قائمة انتظار مبكرة للعملاء\n• تجهيز ال
+ مخزون والشحن قبلها بأسبوعين\nالمصدر: https:/
+ /en.wikipedia.org/wiki/Singles%27_Day
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Singles%27_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ 11.11
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:white-friday-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291123
+DTEND;VALUE=DATE:20291124
+SUMMARY:الجمعة البيضاء
+DESCRIPTION:ابدأ التحضير: 2029-10-24 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• إطلاق العروض مبكراً لقا
+ ئمة المشتركين\n• باقات مجمّعة بدل الخصم 
+ المباشر\n• تجهيز خدمة العملاء لضغط الطلب
+ ات\nالجمعة التالية للخميس الرابع من نوفم
+ بر — كثير من المتاجر تبدأ عروضها قبلها ب
+ أيام أو أسابيع.\nالمصدر: https://en.wikipedia.org/wiki/B
+ lack_Friday_(shopping)
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Black_Friday_(shopping)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ الجمعة البيضاء
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:double-twelve-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291212
+DTEND;VALUE=DATE:20291213
+SUMMARY:12.12
+DESCRIPTION:ابدأ التحضير: 2029-11-28 (قبل 14 يوماً)\nأ
  فكار تسويقية:\n• تصفية مخزون نهاية السنة\
  n• عروض الهدايا قبل الإجازات\n• كوبون لع
  ملاء 11.11 العائدين\nالمصدر: https://en.wikipedia.org/wi

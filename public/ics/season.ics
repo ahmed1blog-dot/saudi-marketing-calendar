@@ -11,73 +11,8 @@ X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
-UID:summer-break-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260823
-SUMMARY:إجازة الصيف
-DESCRIPTION:ابدأ التحضير: 2026-05-26 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• منتجات السفر والرحلات\n
- • أنشطة وألعاب للأطفال في البيت\n• عروض 
- منتصف الإجازة لكسر الركود\nالمصدر: https://www
- .al-madina.com/article/945890
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://www.al-madina.com/article/945890
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ إجازة الصيف
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:back-to-school-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260906
-SUMMARY:العودة للمدارس
-DESCRIPTION:ابدأ التحضير: 2026-07-24 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• قوائم مستلزمات حسب المر
- حلة\n• باقات الحقيبة الكاملة\n• عروض الأ
- سبوع الأول للمعلمين\nالمصدر: https://www.al-madina.
- com/article/945890
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://www.al-madina.com/article/945890
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ العودة للمدارس
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:winter-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270321
-SUMMARY:بداية الشتاء (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-11-21 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• ملابس ومفارش شتوية\n• مس
- تلزمات الكشتات والتخييم\n• مشروبات ساخن
- ة وباقات الشتاء\nالانقلاب الشتوي فلكياً 
- يقع بين 21 و22 ديسمبر، وتبدأ أجواء الشتاء ف
- ي كثير من المناطق قبله.\nتاريخ تقريبي (± ي
- وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
- ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%
- A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A
- 7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ بداية الشتاء
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:summer-break-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270822
 SUMMARY:إجازة الصيف
@@ -97,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:back-to-school-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270905
 SUMMARY:العودة للمدارس
@@ -117,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20280320
 SUMMARY:بداية الشتاء (تقريبي)
@@ -142,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-break-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280622
 DTEND;VALUE=DATE:20280821
 SUMMARY:إجازة الصيف
@@ -162,11 +97,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281221
 DTEND;VALUE=DATE:20290321
 SUMMARY:بداية الشتاء (تقريبي)
 DESCRIPTION:ابدأ التحضير: 2028-11-21 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• ملابس ومفارش شتوية\n• مس
+ تلزمات الكشتات والتخييم\n• مشروبات ساخن
+ ة وباقات الشتاء\nالانقلاب الشتوي فلكياً 
+ يقع بين 21 و22 ديسمبر، وتبدأ أجواء الشتاء ف
+ ي كثير من المناطق قبله.\nتاريخ تقريبي (± ي
+ وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
+ ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%
+ A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
+CATEGORIES:SEASON
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A
+ 7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ بداية الشتاء
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20300321
+SUMMARY:بداية الشتاء (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-11-21 (قبل 30 يوماً)\nأ
  فكار تسويقية:\n• ملابس ومفارش شتوية\n• مس
  تلزمات الكشتات والتخييم\n• مشروبات ساخن
  ة وباقات الشتاء\nالانقلاب الشتوي فلكياً 

@@ -12,132 +12,8 @@ X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
-UID:ramadan-start-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260218
-DTEND;VALUE=DATE:20260320
-SUMMARY:بداية رمضان (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-01-19 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• باقات سحور وإفطار\n• عرو
- ض العشر الأواخر\n• هدايا العيد المبكرة\nت
- اريخ تقريبي (± يوم) — يُحدَّد رسمياً برؤي
- ة الهلال.\nالمصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ بداية رمضان
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:last-ten-nights-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260320
-SUMMARY:العشر الأواخر (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-02-24 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• عروض ليلية بعد التراويح\
- n• تذكير بزكاة الفطر وسلال الصدقة\n• تجه
- يز طلبات العيد قبل الزحمة\nتاريخ تقريبي (
- ± يوم) — يُحدَّد رسمياً برؤية الهلال.\nال
- مصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ العشر الأواخر
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eid-al-fitr-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260324
-SUMMARY:عيد الفطر (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-02-27 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• كسوة العيد وتجهيز البيت\
- n• صناديق عيدية وهدايا\n• شحن مضمون قبل ا
- لعيد\nتاريخ تقريبي (± يوم) — يُحدَّد رسمي
- اً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ عيد الفطر
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:arafah-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260526
-DTEND;VALUE=DATE:20260527
-SUMMARY:يوم عرفة (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-05-12 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• محتوى روحاني هادئ بلا بي
- ع مباشر\n• تذكير بصيام عرفة\n• تجهيز عروض
-  العيد قبلها بيوم\nتاريخ تقريبي (± يوم) — 
- يُحدَّد رسمياً برؤية الهلال.\nالمصدر: https:
- //www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم عرفة
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eid-al-adha-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260531
-SUMMARY:عيد الأضحى (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-05-06 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• مستلزمات الأضاحي والشوا
- ء\n• ملابس وهدايا العيد\n• عروض السفر وال
- إجازة\nتاريخ تقريبي (± يوم) — يُحدَّد رسم
- ياً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.s
- a/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ عيد الأضحى
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hijri-new-year-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:رأس السنة الهجرية (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-06-09 (قبل 7 يوماً)\nأف
- كار تسويقية:\n• تقاويم ومخططات السنة الج
- ديدة\n• محتوى بدايات وأهداف\n• تحديث هوي
- ة المتجر للموسم الجديد\nتاريخ تقريبي (± ي
- وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
- ر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رأس السنة الهجرية
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ramadan-start-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270310
 SUMMARY:بداية رمضان (تقريبي)
@@ -157,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:last-ten-nights-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270310
 SUMMARY:العشر الأواخر (تقريبي)
@@ -178,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-fitr-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270313
 SUMMARY:عيد الفطر (تقريبي)
@@ -198,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:arafah-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:يوم عرفة (تقريبي)
@@ -219,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-adha-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270520
 SUMMARY:عيد الأضحى (تقريبي)
@@ -240,7 +116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hijri-new-year-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:رأس السنة الهجرية (تقريبي)
@@ -261,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ramadan-start-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280227
 SUMMARY:بداية رمضان (تقريبي)
@@ -281,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:last-ten-nights-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280217
 DTEND;VALUE=DATE:20280227
 SUMMARY:العشر الأواخر (تقريبي)
@@ -302,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-fitr-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280301
 SUMMARY:عيد الفطر (تقريبي)
@@ -322,7 +198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:arafah-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280504
 DTEND;VALUE=DATE:20280505
 SUMMARY:يوم عرفة (تقريبي)
@@ -343,7 +219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-adha-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280509
 SUMMARY:عيد الأضحى (تقريبي)
@@ -364,11 +240,135 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hijri-new-year-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280525
 DTEND;VALUE=DATE:20280526
 SUMMARY:رأس السنة الهجرية (تقريبي)
 DESCRIPTION:ابدأ التحضير: 2028-05-18 (قبل 7 يوماً)\nأف
+ كار تسويقية:\n• تقاويم ومخططات السنة الج
+ ديدة\n• محتوى بدايات وأهداف\n• تحديث هوي
+ ة المتجر للموسم الجديد\nتاريخ تقريبي (± ي
+ وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
+ ر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رأس السنة الهجرية
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-start-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290116
+DTEND;VALUE=DATE:20290215
+SUMMARY:بداية رمضان (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2028-12-17 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• باقات سحور وإفطار\n• عرو
+ ض العشر الأواخر\n• هدايا العيد المبكرة\nت
+ اريخ تقريبي (± يوم) — يُحدَّد رسمياً برؤي
+ ة الهلال.\nالمصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ بداية رمضان
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:last-ten-nights-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290205
+DTEND;VALUE=DATE:20290215
+SUMMARY:العشر الأواخر (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-01-22 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• عروض ليلية بعد التراويح\
+ n• تذكير بزكاة الفطر وسلال الصدقة\n• تجه
+ يز طلبات العيد قبل الزحمة\nتاريخ تقريبي (
+ ± يوم) — يُحدَّد رسمياً برؤية الهلال.\nال
+ مصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ العشر الأواخر
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290218
+SUMMARY:عيد الفطر (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-01-24 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• كسوة العيد وتجهيز البيت\
+ n• صناديق عيدية وهدايا\n• شحن مضمون قبل ا
+ لعيد\nتاريخ تقريبي (± يوم) — يُحدَّد رسمي
+ اً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ عيد الفطر
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290423
+DTEND;VALUE=DATE:20290424
+SUMMARY:يوم عرفة (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-04-09 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• محتوى روحاني هادئ بلا بي
+ ع مباشر\n• تذكير بصيام عرفة\n• تجهيز عروض
+  العيد قبلها بيوم\nتاريخ تقريبي (± يوم) — 
+ يُحدَّد رسمياً برؤية الهلال.\nالمصدر: https:
+ //www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم عرفة
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-adha-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290428
+SUMMARY:عيد الأضحى (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-04-03 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• مستلزمات الأضاحي والشوا
+ ء\n• ملابس وهدايا العيد\n• عروض السفر وال
+ إجازة\nتاريخ تقريبي (± يوم) — يُحدَّد رسم
+ ياً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.s
+ a/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ عيد الأضحى
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hijri-new-year-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:رأس السنة الهجرية (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-05-07 (قبل 7 يوماً)\nأف
  كار تسويقية:\n• تقاويم ومخططات السنة الج
  ديدة\n• محتوى بدايات وأهداف\n• تحديث هوي
  ة المتجر للموسم الجديد\nتاريخ تقريبي (± ي

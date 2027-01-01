@@ -11,909 +11,8 @@ X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
-UID:citizen-account-20260111@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260111
-DTEND;VALUE=DATE:20260112
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-01-08 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260127@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260127
-DTEND;VALUE=DATE:20260128
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-01-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260210@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260210
-DTEND;VALUE=DATE:20260211
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-02-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:valentines-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260214
-DTEND;VALUE=DATE:20260215
-SUMMARY:يوم الحب (موسم الهدايا)
-DESCRIPTION:ابدأ التحضير: 2026-01-24 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• بوكسات هدايا جاهزة\n• بط
- اقة إهداء مكتوبة مجاناً\n• توصيل في نفس ا
- ليوم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%
- D8%A7%D9%84%D8%AD%D8%A8
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%
- A8
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم الحب (موسم الهد
- ايا)
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ramadan-start-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260218
-DTEND;VALUE=DATE:20260320
-SUMMARY:بداية رمضان (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-01-19 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• باقات سحور وإفطار\n• عرو
- ض العشر الأواخر\n• هدايا العيد المبكرة\nت
- اريخ تقريبي (± يوم) — يُحدَّد رسمياً برؤي
- ة الهلال.\nالمصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ بداية رمضان
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:founding-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260222
-DTEND;VALUE=DATE:20260223
-SUMMARY:يوم التأسيس
-DESCRIPTION:ابدأ التحضير: 2026-01-23 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• تغليف وهوية مستوحاة من 17
- 27م\n• منتجات تراثية وقطع محدودة\n• محتوى 
- عن قصة الدولة السعودية الأولى\nالمصدر: http
- s://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B
- 3%D9%8A%D8%B3
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%
- A3%D8%B3%D9%8A%D8%B3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم التأسيس
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260226@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260226
-DTEND;VALUE=DATE:20260227
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-02-23 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260310@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260311
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-03-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:last-ten-nights-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260320
-SUMMARY:العشر الأواخر (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-02-24 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• عروض ليلية بعد التراويح\
- n• تذكير بزكاة الفطر وسلال الصدقة\n• تجه
- يز طلبات العيد قبل الزحمة\nتاريخ تقريبي (
- ± يوم) — يُحدَّد رسمياً برؤية الهلال.\nال
- مصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ العشر الأواخر
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:flag-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260311
-DTEND;VALUE=DATE:20260312
-SUMMARY:يوم العلم
-DESCRIPTION:ابدأ التحضير: 2026-02-25 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• لمسة خضراء على المنتجات 
- والتغليف\n• محتوى عن معاني العلم\n• إصدا
- ر خاص بكمية محدودة\nالمصدر: https://ar.wikipedia.org/
- wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3
- %D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%
- 84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم العلم
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eid-al-fitr-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260324
-SUMMARY:عيد الفطر (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-02-27 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• كسوة العيد وتجهيز البيت\
- n• صناديق عيدية وهدايا\n• شحن مضمون قبل ا
- لعيد\nتاريخ تقريبي (± يوم) — يُحدَّد رسمي
- اً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ عيد الفطر
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mothers-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-SUMMARY:يوم الأم
-DESCRIPTION:ابدأ التحضير: 2026-02-28 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• دليل هدايا حسب الميزاني
- ة\n• تغليف هدايا مجاني\n• قصص العملاء مع 
- أمهاتهم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D
- 8%AF_%D8%A7%D9%84%D8%A3%D9%85
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%
- 85
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم الأم
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260326@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260326
-DTEND;VALUE=DATE:20260327
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-03-23 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260409@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260409
-DTEND;VALUE=DATE:20260410
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-04-06 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260427@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260427
-DTEND;VALUE=DATE:20260428
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-04-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260510@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260510
-DTEND;VALUE=DATE:20260511
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-05-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:arafah-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260526
-DTEND;VALUE=DATE:20260527
-SUMMARY:يوم عرفة (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-05-12 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• محتوى روحاني هادئ بلا بي
- ع مباشر\n• تذكير بصيام عرفة\n• تجهيز عروض
-  العيد قبلها بيوم\nتاريخ تقريبي (± يوم) — 
- يُحدَّد رسمياً برؤية الهلال.\nالمصدر: https:
- //www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم عرفة
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eid-al-adha-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260531
-SUMMARY:عيد الأضحى (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-05-06 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• مستلزمات الأضاحي والشوا
- ء\n• ملابس وهدايا العيد\n• عروض السفر وال
- إجازة\nتاريخ تقريبي (± يوم) — يُحدَّد رسم
- ياً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.s
- a/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ عيد الأضحى
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260527@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260528
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-05-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260610@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-06-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hijri-new-year-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:رأس السنة الهجرية (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-06-09 (قبل 7 يوماً)\nأف
- كار تسويقية:\n• تقاويم ومخططات السنة الج
- ديدة\n• محتوى بدايات وأهداف\n• تحديث هوي
- ة المتجر للموسم الجديد\nتاريخ تقريبي (± ي
- وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
- ر: https://www.ummulqura.org.sa/
-CATEGORIES:RELIGIOUS
-TRANSP:TRANSPARENT
-URL:https://www.ummulqura.org.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رأس السنة الهجرية
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:summer-break-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260823
-SUMMARY:إجازة الصيف
-DESCRIPTION:ابدأ التحضير: 2026-05-26 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• منتجات السفر والرحلات\n
- • أنشطة وألعاب للأطفال في البيت\n• عروض 
- منتصف الإجازة لكسر الركود\nالمصدر: https://www
- .al-madina.com/article/945890
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://www.al-madina.com/article/945890
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ إجازة الصيف
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260628@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260628
-DTEND;VALUE=DATE:20260629
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-06-25 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260709@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260710
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-07-06 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260727@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260727
-DTEND;VALUE=DATE:20260728
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-07-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260810@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-08-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:back-to-school-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260906
-SUMMARY:العودة للمدارس
-DESCRIPTION:ابدأ التحضير: 2026-07-24 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• قوائم مستلزمات حسب المر
- حلة\n• باقات الحقيبة الكاملة\n• عروض الأ
- سبوع الأول للمعلمين\nالمصدر: https://www.al-madina.
- com/article/945890
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://www.al-madina.com/article/945890
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ العودة للمدارس
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260827@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-08-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20260910@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260910
-DTEND;VALUE=DATE:20260911
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-09-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:national-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SUMMARY:اليوم الوطني
-DESCRIPTION:ابدأ التحضير: 2026-08-24 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• خصم مرتبط بالرقم الوطني 
- للسنة\n• تشكيلة خضراء وتغليف وطني\n• محت
- وى مشاركة العملاء بالهوية الوطنية\nالمصد
- ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9
- %84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%
- 84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ اليوم الوطني
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20260927@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-09-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20261011@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-10-08 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20261027@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-10-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20261110@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-11-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:singles-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:11.11
-DESCRIPTION:ابدأ التحضير: 2026-10-21 (قبل 21 يوماً)\nأ
- فكار تسويقية:\n• خصم 11% أو عروض الساعة 11\n
- • قائمة انتظار مبكرة للعملاء\n• تجهيز ال
- مخزون والشحن قبلها بأسبوعين\nالمصدر: https:/
- /en.wikipedia.org/wiki/Singles%27_Day
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Singles%27_Day
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ 11.11
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20261126@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-11-23 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:white-friday-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:الجمعة البيضاء
-DESCRIPTION:ابدأ التحضير: 2026-10-28 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• إطلاق العروض مبكراً لقا
- ئمة المشتركين\n• باقات مجمّعة بدل الخصم 
- المباشر\n• تجهيز خدمة العملاء لضغط الطلب
- ات\nالجمعة التالية للخميس الرابع من نوفم
- بر — كثير من المتاجر تبدأ عروضها قبلها ب
- أيام أو أسابيع.\nالمصدر: https://en.wikipedia.org/wiki/B
- lack_Friday_(shopping)
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Black_Friday_(shopping)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ الجمعة البيضاء
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citizen-account-20261210@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:دعم حساب المواطن
-DESCRIPTION:ابدأ التحضير: 2026-12-07 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• عروض الأساسيات والمنزل\n
- • باقات توفير عائلية\n• تقسيط بدون فوائد
- \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
- عة للبرنامج. الجمعة ← الخميس قبله، والسب
- ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
- ing/faqs
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://portal.ca.gov.sa/#/landing/faqs
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:double-twelve-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:12.12
-DESCRIPTION:ابدأ التحضير: 2026-11-28 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• تصفية مخزون نهاية السنة\
- n• عروض الهدايا قبل الإجازات\n• كوبون لع
- ملاء 11.11 العائدين\nالمصدر: https://en.wikipedia.org/wi
- ki/Double_Twelve_Day
-CATEGORIES:COMMERCIAL
-TRANSP:TRANSPARENT
-URL:https://en.wikipedia.org/wiki/Double_Twelve_Day
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ 12.12
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:winter-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270321
-SUMMARY:بداية الشتاء (تقريبي)
-DESCRIPTION:ابدأ التحضير: 2026-11-21 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• ملابس ومفارش شتوية\n• مس
- تلزمات الكشتات والتخييم\n• مشروبات ساخن
- ة وباقات الشتاء\nالانقلاب الشتوي فلكياً 
- يقع بين 21 و22 ديسمبر، وتبدأ أجواء الشتاء ف
- ي كثير من المناطق قبله.\nتاريخ تقريبي (± ي
- وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
- ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%
- A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
-CATEGORIES:SEASON
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A
- 7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ بداية الشتاء
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gov-salary-20261227@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:رواتب موظفي الدولة
-DESCRIPTION:ابدأ التحضير: 2026-12-24 (قبل 3 يوماً)\nأف
- كار تسويقية:\n• إطلاق العروض مساء يوم الر
- اتب\n• تذكير السلة المتروكة بعد الراتب\n
- • منتجات الشراء المتكرر الشهري\nيوم 27 من 
- كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
- قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
- تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
- .sa/
-CATEGORIES:PAYDAY
-TRANSP:TRANSPARENT
-URL:https://www.mof.gov.sa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:citizen-account-20270110@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:دعم حساب المواطن
@@ -935,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270127@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:رواتب موظفي الدولة
@@ -958,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ramadan-start-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270310
 SUMMARY:بداية رمضان (تقريبي)
@@ -978,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270210@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:دعم حساب المواطن
@@ -1000,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:valentines-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:يوم الحب (موسم الهدايا)
@@ -1022,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:founding-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:يوم التأسيس
@@ -1044,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270228@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:رواتب موظفي الدولة
@@ -1067,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:last-ten-nights-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270310
 SUMMARY:العشر الأواخر (تقريبي)
@@ -1088,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-fitr-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270313
 SUMMARY:عيد الفطر (تقريبي)
@@ -1108,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270310@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:دعم حساب المواطن
@@ -1130,7 +229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:flag-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:يوم العلم
@@ -1152,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mothers-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:يوم الأم
@@ -1173,7 +272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270328@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:رواتب موظفي الدولة
@@ -1196,7 +295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270411@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:دعم حساب المواطن
@@ -1218,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270427@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:رواتب موظفي الدولة
@@ -1241,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270510@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:دعم حساب المواطن
@@ -1263,7 +362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:arafah-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:يوم عرفة (تقريبي)
@@ -1284,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-adha-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270520
 SUMMARY:عيد الأضحى (تقريبي)
@@ -1305,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270527@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:رواتب موظفي الدولة
@@ -1328,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hijri-new-year-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:رأس السنة الهجرية (تقريبي)
@@ -1349,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270610@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:دعم حساب المواطن
@@ -1371,7 +470,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-break-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270822
 SUMMARY:إجازة الصيف
@@ -1391,7 +490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270627@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:رواتب موظفي الدولة
@@ -1414,7 +513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270711@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:دعم حساب المواطن
@@ -1436,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270727@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:رواتب موظفي الدولة
@@ -1459,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270810@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:دعم حساب المواطن
@@ -1481,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:back-to-school-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270905
 SUMMARY:العودة للمدارس
@@ -1501,7 +600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270826@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:رواتب موظفي الدولة
@@ -1524,7 +623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20270909@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:دعم حساب المواطن
@@ -1546,7 +645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:national-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:اليوم الوطني
@@ -1568,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20270927@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:رواتب موظفي الدولة
@@ -1591,7 +690,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20271010@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:دعم حساب المواطن
@@ -1613,7 +712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20271027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:رواتب موظفي الدولة
@@ -1636,7 +735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20271110@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:دعم حساب المواطن
@@ -1658,7 +757,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:singles-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:11.11
@@ -1678,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:white-friday-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:الجمعة البيضاء
@@ -1701,7 +800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20271128@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:رواتب موظفي الدولة
@@ -1724,7 +823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20271209@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:دعم حساب المواطن
@@ -1746,7 +845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:double-twelve-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:12.12
@@ -1766,7 +865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20280320
 SUMMARY:بداية الشتاء (تقريبي)
@@ -1791,7 +890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20271227@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
 SUMMARY:رواتب موظفي الدولة
@@ -1814,7 +913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280110@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280110
 DTEND;VALUE=DATE:20280111
 SUMMARY:دعم حساب المواطن
@@ -1836,7 +935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280127@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280127
 DTEND;VALUE=DATE:20280128
 SUMMARY:رواتب موظفي الدولة
@@ -1859,7 +958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ramadan-start-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280227
 SUMMARY:بداية رمضان (تقريبي)
@@ -1879,7 +978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280210@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280210
 DTEND;VALUE=DATE:20280211
 SUMMARY:دعم حساب المواطن
@@ -1901,7 +1000,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:valentines-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280214
 DTEND;VALUE=DATE:20280215
 SUMMARY:يوم الحب (موسم الهدايا)
@@ -1923,7 +1022,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:last-ten-nights-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280217
 DTEND;VALUE=DATE:20280227
 SUMMARY:العشر الأواخر (تقريبي)
@@ -1944,7 +1043,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:founding-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280222
 DTEND;VALUE=DATE:20280223
 SUMMARY:يوم التأسيس
@@ -1966,7 +1065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-fitr-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280301
 SUMMARY:عيد الفطر (تقريبي)
@@ -1986,7 +1085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280227@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280227
 DTEND;VALUE=DATE:20280228
 SUMMARY:رواتب موظفي الدولة
@@ -2009,7 +1108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280309@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280309
 DTEND;VALUE=DATE:20280310
 SUMMARY:دعم حساب المواطن
@@ -2031,7 +1130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:flag-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280311
 DTEND;VALUE=DATE:20280312
 SUMMARY:يوم العلم
@@ -2053,7 +1152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mothers-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280322
 SUMMARY:يوم الأم
@@ -2074,7 +1173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280327@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280327
 DTEND;VALUE=DATE:20280328
 SUMMARY:رواتب موظفي الدولة
@@ -2097,7 +1196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280410@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280410
 DTEND;VALUE=DATE:20280411
 SUMMARY:دعم حساب المواطن
@@ -2119,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280427@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280427
 DTEND;VALUE=DATE:20280428
 SUMMARY:رواتب موظفي الدولة
@@ -2142,7 +1241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:arafah-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280504
 DTEND;VALUE=DATE:20280505
 SUMMARY:يوم عرفة (تقريبي)
@@ -2163,7 +1262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eid-al-adha-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280509
 SUMMARY:عيد الأضحى (تقريبي)
@@ -2184,7 +1283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280510@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280510
 DTEND;VALUE=DATE:20280511
 SUMMARY:دعم حساب المواطن
@@ -2206,7 +1305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hijri-new-year-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280525
 DTEND;VALUE=DATE:20280526
 SUMMARY:رأس السنة الهجرية (تقريبي)
@@ -2227,7 +1326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280528@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:رواتب موظفي الدولة
@@ -2250,7 +1349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280611@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280611
 DTEND;VALUE=DATE:20280612
 SUMMARY:دعم حساب المواطن
@@ -2272,7 +1371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-break-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280622
 DTEND;VALUE=DATE:20280821
 SUMMARY:إجازة الصيف
@@ -2292,7 +1391,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280627@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280627
 DTEND;VALUE=DATE:20280628
 SUMMARY:رواتب موظفي الدولة
@@ -2315,7 +1414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280710@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280710
 DTEND;VALUE=DATE:20280711
 SUMMARY:دعم حساب المواطن
@@ -2337,7 +1436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280727@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280727
 DTEND;VALUE=DATE:20280728
 SUMMARY:رواتب موظفي الدولة
@@ -2360,7 +1459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280810@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280810
 DTEND;VALUE=DATE:20280811
 SUMMARY:دعم حساب المواطن
@@ -2382,7 +1481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280827@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280827
 DTEND;VALUE=DATE:20280828
 SUMMARY:رواتب موظفي الدولة
@@ -2405,7 +1504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20280910@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280910
 DTEND;VALUE=DATE:20280911
 SUMMARY:دعم حساب المواطن
@@ -2427,7 +1526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:national-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280923
 DTEND;VALUE=DATE:20280924
 SUMMARY:اليوم الوطني
@@ -2449,7 +1548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20280927@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280927
 DTEND;VALUE=DATE:20280928
 SUMMARY:رواتب موظفي الدولة
@@ -2472,7 +1571,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20281010@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281010
 DTEND;VALUE=DATE:20281011
 SUMMARY:دعم حساب المواطن
@@ -2494,7 +1593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20281026@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281026
 DTEND;VALUE=DATE:20281027
 SUMMARY:رواتب موظفي الدولة
@@ -2517,7 +1616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20281109@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281109
 DTEND;VALUE=DATE:20281110
 SUMMARY:دعم حساب المواطن
@@ -2539,7 +1638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:singles-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281111
 DTEND;VALUE=DATE:20281112
 SUMMARY:11.11
@@ -2559,7 +1658,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:white-friday-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281124
 DTEND;VALUE=DATE:20281125
 SUMMARY:الجمعة البيضاء
@@ -2582,7 +1681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20281127@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281127
 DTEND;VALUE=DATE:20281128
 SUMMARY:رواتب موظفي الدولة
@@ -2605,7 +1704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:citizen-account-20281210@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281210
 DTEND;VALUE=DATE:20281211
 SUMMARY:دعم حساب المواطن
@@ -2627,7 +1726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:double-twelve-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281212
 DTEND;VALUE=DATE:20281213
 SUMMARY:12.12
@@ -2647,7 +1746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281221
 DTEND;VALUE=DATE:20290321
 SUMMARY:بداية الشتاء (تقريبي)
@@ -2672,11 +1771,872 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gov-salary-20281227@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20281227
 DTEND;VALUE=DATE:20281228
 SUMMARY:رواتب موظفي الدولة
 DESCRIPTION:ابدأ التحضير: 2028-12-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290110@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290110
+DTEND;VALUE=DATE:20290111
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-01-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-start-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290116
+DTEND;VALUE=DATE:20290215
+SUMMARY:بداية رمضان (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2028-12-17 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• باقات سحور وإفطار\n• عرو
+ ض العشر الأواخر\n• هدايا العيد المبكرة\nت
+ اريخ تقريبي (± يوم) — يُحدَّد رسمياً برؤي
+ ة الهلال.\nالمصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ بداية رمضان
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290128@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290128
+DTEND;VALUE=DATE:20290129
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-01-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:last-ten-nights-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290205
+DTEND;VALUE=DATE:20290215
+SUMMARY:العشر الأواخر (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-01-22 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• عروض ليلية بعد التراويح\
+ n• تذكير بزكاة الفطر وسلال الصدقة\n• تجه
+ يز طلبات العيد قبل الزحمة\nتاريخ تقريبي (
+ ± يوم) — يُحدَّد رسمياً برؤية الهلال.\nال
+ مصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ العشر الأواخر
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290211@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290211
+DTEND;VALUE=DATE:20290212
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-02-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290218
+SUMMARY:عيد الفطر (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-01-24 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• كسوة العيد وتجهيز البيت\
+ n• صناديق عيدية وهدايا\n• شحن مضمون قبل ا
+ لعيد\nتاريخ تقريبي (± يوم) — يُحدَّد رسمي
+ اً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ عيد الفطر
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:valentines-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290215
+SUMMARY:يوم الحب (موسم الهدايا)
+DESCRIPTION:ابدأ التحضير: 2029-01-24 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• بوكسات هدايا جاهزة\n• بط
+ اقة إهداء مكتوبة مجاناً\n• توصيل في نفس ا
+ ليوم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%
+ D8%A7%D9%84%D8%AD%D8%A8
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%
+ A8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم الحب (موسم الهد
+ ايا)
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:founding-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290222
+DTEND;VALUE=DATE:20290223
+SUMMARY:يوم التأسيس
+DESCRIPTION:ابدأ التحضير: 2029-01-23 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• تغليف وهوية مستوحاة من 17
+ 27م\n• منتجات تراثية وقطع محدودة\n• محتوى 
+ عن قصة الدولة السعودية الأولى\nالمصدر: http
+ s://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B
+ 3%D9%8A%D8%B3
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%
+ A3%D8%B3%D9%8A%D8%B3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم التأسيس
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290227@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-02-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290311@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290311
+DTEND;VALUE=DATE:20290312
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-03-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flag-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290311
+DTEND;VALUE=DATE:20290312
+SUMMARY:يوم العلم
+DESCRIPTION:ابدأ التحضير: 2029-02-25 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• لمسة خضراء على المنتجات 
+ والتغليف\n• محتوى عن معاني العلم\n• إصدا
+ ر خاص بكمية محدودة\nالمصدر: https://ar.wikipedia.org/
+ wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3
+ %D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%
+ 84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم العلم
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mothers-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290321
+DTEND;VALUE=DATE:20290322
+SUMMARY:يوم الأم
+DESCRIPTION:ابدأ التحضير: 2029-02-28 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• دليل هدايا حسب الميزاني
+ ة\n• تغليف هدايا مجاني\n• قصص العملاء مع 
+ أمهاتهم\nالمصدر: https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D
+ 8%AF_%D8%A7%D9%84%D8%A3%D9%85
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%
+ 85
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم الأم
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290327@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-03-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290410@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290410
+DTEND;VALUE=DATE:20290411
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-04-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290423
+DTEND;VALUE=DATE:20290424
+SUMMARY:يوم عرفة (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-04-09 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• محتوى روحاني هادئ بلا بي
+ ع مباشر\n• تذكير بصيام عرفة\n• تجهيز عروض
+  العيد قبلها بيوم\nتاريخ تقريبي (± يوم) — 
+ يُحدَّد رسمياً برؤية الهلال.\nالمصدر: https:
+ //www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم عرفة
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-adha-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290428
+SUMMARY:عيد الأضحى (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-04-03 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• مستلزمات الأضاحي والشوا
+ ء\n• ملابس وهدايا العيد\n• عروض السفر وال
+ إجازة\nتاريخ تقريبي (± يوم) — يُحدَّد رسم
+ ياً برؤية الهلال.\nالمصدر: https://www.ummulqura.org.s
+ a/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ عيد الأضحى
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290426@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290426
+DTEND;VALUE=DATE:20290427
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-04-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290510@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290510
+DTEND;VALUE=DATE:20290511
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-05-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hijri-new-year-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:رأس السنة الهجرية (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-05-07 (قبل 7 يوماً)\nأف
+ كار تسويقية:\n• تقاويم ومخططات السنة الج
+ ديدة\n• محتوى بدايات وأهداف\n• تحديث هوي
+ ة المتجر للموسم الجديد\nتاريخ تقريبي (± ي
+ وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
+ ر: https://www.ummulqura.org.sa/
+CATEGORIES:RELIGIOUS
+TRANSP:TRANSPARENT
+URL:https://www.ummulqura.org.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رأس السنة الهجرية
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290527@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-05-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290610@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290610
+DTEND;VALUE=DATE:20290611
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-06-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290627@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290627
+DTEND;VALUE=DATE:20290628
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-06-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290710@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290710
+DTEND;VALUE=DATE:20290711
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-07-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290726@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290726
+DTEND;VALUE=DATE:20290727
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-07-23 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290809@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290809
+DTEND;VALUE=DATE:20290810
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-08-06 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290827@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290827
+DTEND;VALUE=DATE:20290828
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-08-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20290910@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290910
+DTEND;VALUE=DATE:20290911
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-09-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290923
+DTEND;VALUE=DATE:20290924
+SUMMARY:اليوم الوطني
+DESCRIPTION:ابدأ التحضير: 2029-08-24 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• خصم مرتبط بالرقم الوطني 
+ للسنة\n• تشكيلة خضراء وتغليف وطني\n• محت
+ وى مشاركة العملاء بالهوية الوطنية\nالمصد
+ ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9
+ %84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%
+ 84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ اليوم الوطني
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20290927@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290927
+DTEND;VALUE=DATE:20290928
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-09-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20291010@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291010
+DTEND;VALUE=DATE:20291011
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-10-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20291028@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291028
+DTEND;VALUE=DATE:20291029
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-10-25 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20291111@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291111
+DTEND;VALUE=DATE:20291112
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-11-08 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:singles-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291111
+DTEND;VALUE=DATE:20291112
+SUMMARY:11.11
+DESCRIPTION:ابدأ التحضير: 2029-10-21 (قبل 21 يوماً)\nأ
+ فكار تسويقية:\n• خصم 11% أو عروض الساعة 11\n
+ • قائمة انتظار مبكرة للعملاء\n• تجهيز ال
+ مخزون والشحن قبلها بأسبوعين\nالمصدر: https:/
+ /en.wikipedia.org/wiki/Singles%27_Day
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Singles%27_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ 11.11
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:white-friday-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291123
+DTEND;VALUE=DATE:20291124
+SUMMARY:الجمعة البيضاء
+DESCRIPTION:ابدأ التحضير: 2029-10-24 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• إطلاق العروض مبكراً لقا
+ ئمة المشتركين\n• باقات مجمّعة بدل الخصم 
+ المباشر\n• تجهيز خدمة العملاء لضغط الطلب
+ ات\nالجمعة التالية للخميس الرابع من نوفم
+ بر — كثير من المتاجر تبدأ عروضها قبلها ب
+ أيام أو أسابيع.\nالمصدر: https://en.wikipedia.org/wiki/B
+ lack_Friday_(shopping)
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Black_Friday_(shopping)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ الجمعة البيضاء
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20291127@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291127
+DTEND;VALUE=DATE:20291128
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-11-24 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• إطلاق العروض مساء يوم الر
+ اتب\n• تذكير السلة المتروكة بعد الراتب\n
+ • منتجات الشراء المتكرر الشهري\nيوم 27 من 
+ كل شهر ميلادي (توجيه 2018). الجمعة ← الخميس 
+ قبله، والسبت ← الأحد بعده. قد تُقدَّم اس
+ تثنائياً قبل الأعياد.\nالمصدر: https://www.mof.gov
+ .sa/
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://www.mof.gov.sa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ رواتب موظفي الدولة
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citizen-account-20291210@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291210
+DTEND;VALUE=DATE:20291211
+SUMMARY:دعم حساب المواطن
+DESCRIPTION:ابدأ التحضير: 2029-12-07 (قبل 3 يوماً)\nأف
+ كار تسويقية:\n• عروض الأساسيات والمنزل\n
+ • باقات توفير عائلية\n• تقسيط بدون فوائد
+ \nيوم 10 من كل شهر ميلادي حسب الأسئلة الشائ
+ عة للبرنامج. الجمعة ← الخميس قبله، والسب
+ ت ← الأحد بعده.\nالمصدر: https://portal.ca.gov.sa/#/land
+ ing/faqs
+CATEGORIES:PAYDAY
+TRANSP:TRANSPARENT
+URL:https://portal.ca.gov.sa/#/landing/faqs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ دعم حساب المواطن
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:double-twelve-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291212
+DTEND;VALUE=DATE:20291213
+SUMMARY:12.12
+DESCRIPTION:ابدأ التحضير: 2029-11-28 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• تصفية مخزون نهاية السنة\
+ n• عروض الهدايا قبل الإجازات\n• كوبون لع
+ ملاء 11.11 العائدين\nالمصدر: https://en.wikipedia.org/wi
+ ki/Double_Twelve_Day
+CATEGORIES:COMMERCIAL
+TRANSP:TRANSPARENT
+URL:https://en.wikipedia.org/wiki/Double_Twelve_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ 12.12
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20300321
+SUMMARY:بداية الشتاء (تقريبي)
+DESCRIPTION:ابدأ التحضير: 2029-11-21 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• ملابس ومفارش شتوية\n• مس
+ تلزمات الكشتات والتخييم\n• مشروبات ساخن
+ ة وباقات الشتاء\nالانقلاب الشتوي فلكياً 
+ يقع بين 21 و22 ديسمبر، وتبدأ أجواء الشتاء ف
+ ي كثير من المناطق قبله.\nتاريخ تقريبي (± ي
+ وم) — يُحدَّد رسمياً برؤية الهلال.\nالمصد
+ ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%
+ A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
+CATEGORIES:SEASON
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A
+ 7%D8%A8_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ بداية الشتاء
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gov-salary-20291227@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20291227
+DTEND;VALUE=DATE:20291228
+SUMMARY:رواتب موظفي الدولة
+DESCRIPTION:ابدأ التحضير: 2029-12-24 (قبل 3 يوماً)\nأف
  كار تسويقية:\n• إطلاق العروض مساء يوم الر
  اتب\n• تذكير السلة المتروكة بعد الراتب\n
  • منتجات الشراء المتكرر الشهري\nيوم 27 من 

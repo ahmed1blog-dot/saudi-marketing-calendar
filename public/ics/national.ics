@@ -12,74 +12,8 @@ X-WR-CALDESC:كل مواسم التسويق في السعودية — هج
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
-UID:founding-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260222
-DTEND;VALUE=DATE:20260223
-SUMMARY:يوم التأسيس
-DESCRIPTION:ابدأ التحضير: 2026-01-23 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• تغليف وهوية مستوحاة من 17
- 27م\n• منتجات تراثية وقطع محدودة\n• محتوى 
- عن قصة الدولة السعودية الأولى\nالمصدر: http
- s://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B
- 3%D9%8A%D8%B3
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%
- A3%D8%B3%D9%8A%D8%B3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم التأسيس
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:flag-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260311
-DTEND;VALUE=DATE:20260312
-SUMMARY:يوم العلم
-DESCRIPTION:ابدأ التحضير: 2026-02-25 (قبل 14 يوماً)\nأ
- فكار تسويقية:\n• لمسة خضراء على المنتجات 
- والتغليف\n• محتوى عن معاني العلم\n• إصدا
- ر خاص بكمية محدودة\nالمصدر: https://ar.wikipedia.org/
- wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3
- %D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%
- 84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ يوم العلم
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:national-day-2026@ahmedqa.com
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SUMMARY:اليوم الوطني
-DESCRIPTION:ابدأ التحضير: 2026-08-24 (قبل 30 يوماً)\nأ
- فكار تسويقية:\n• خصم مرتبط بالرقم الوطني 
- للسنة\n• تشكيلة خضراء وتغليف وطني\n• محت
- وى مشاركة العملاء بالهوية الوطنية\nالمصد
- ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9
- %84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
-CATEGORIES:NATIONAL
-TRANSP:TRANSPARENT
-URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%
- 84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ابدأ التحضير لـ اليوم الوطني
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:founding-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:يوم التأسيس
@@ -101,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:flag-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:يوم العلم
@@ -123,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:national-day-2027@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:اليوم الوطني
@@ -145,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:founding-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280222
 DTEND;VALUE=DATE:20280223
 SUMMARY:يوم التأسيس
@@ -167,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:flag-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280311
 DTEND;VALUE=DATE:20280312
 SUMMARY:يوم العلم
@@ -189,11 +123,77 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:national-day-2028@ahmedqa.com
-DTSTAMP:20261102T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20280923
 DTEND;VALUE=DATE:20280924
 SUMMARY:اليوم الوطني
 DESCRIPTION:ابدأ التحضير: 2028-08-24 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• خصم مرتبط بالرقم الوطني 
+ للسنة\n• تشكيلة خضراء وتغليف وطني\n• محت
+ وى مشاركة العملاء بالهوية الوطنية\nالمصد
+ ر: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9
+ %84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%85_%D8%A7%D9%
+ 84%D9%88%D8%B7%D9%86%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ اليوم الوطني
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:founding-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290222
+DTEND;VALUE=DATE:20290223
+SUMMARY:يوم التأسيس
+DESCRIPTION:ابدأ التحضير: 2029-01-23 (قبل 30 يوماً)\nأ
+ فكار تسويقية:\n• تغليف وهوية مستوحاة من 17
+ 27م\n• منتجات تراثية وقطع محدودة\n• محتوى 
+ عن قصة الدولة السعودية الأولى\nالمصدر: http
+ s://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%A3%D8%B
+ 3%D9%8A%D8%B3
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AA%D8%
+ A3%D8%B3%D9%8A%D8%B3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم التأسيس
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flag-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290311
+DTEND;VALUE=DATE:20290312
+SUMMARY:يوم العلم
+DESCRIPTION:ابدأ التحضير: 2029-02-25 (قبل 14 يوماً)\nأ
+ فكار تسويقية:\n• لمسة خضراء على المنتجات 
+ والتغليف\n• محتوى عن معاني العلم\n• إصدا
+ ر خاص بكمية محدودة\nالمصدر: https://ar.wikipedia.org/
+ wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%84%D9%85_(%D8%A7%D9%84%D8%B3
+ %D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+CATEGORIES:NATIONAL
+TRANSP:TRANSPARENT
+URL:https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%B9%D9%
+ 84%D9%85_(%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ابدأ التحضير لـ يوم العلم
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-day-2029@ahmedqa.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20290923
+DTEND;VALUE=DATE:20290924
+SUMMARY:اليوم الوطني
+DESCRIPTION:ابدأ التحضير: 2029-08-24 (قبل 30 يوماً)\nأ
  فكار تسويقية:\n• خصم مرتبط بالرقم الوطني 
  للسنة\n• تشكيلة خضراء وتغليف وطني\n• محت
  وى مشاركة العملاء بالهوية الوطنية\nالمصد
